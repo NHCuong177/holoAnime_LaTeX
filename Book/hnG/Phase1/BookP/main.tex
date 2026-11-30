@@ -92,7 +92,7 @@
 
 % Đặt font chính và font tiếng Nhật
 \setmainfont{Times New Roman}
-\setmainjfont{FOT-Skip Std B}
+\setmainjfont[Path=../../../../Fontface/]{FOT-Skip Std B.otf}
 \setmathfont
 [    Extension = .otf,
      BoldFont = XITSMath-Bold,
@@ -278,26 +278,26 @@
 % Tên cuốn truyện
 \fancyhead[LO]
 {\device\fontsize{18pt}{18pt}\selectfont
-  \color{vol}{Miko's Duty}
-  \\[-18pt]}
+    \color{vol}{Miko's Duty}
+    \\[-18pt]}
 \fancyhead[RE]
 {\device\fontsize{18pt}{18pt}\selectfont
-  \color{vol}{Le devoir de Miko}
-  \\[-18pt]}
+    \color{vol}{Le devoir de Miko}
+    \\[-18pt]}
 % Số chương
 \fancyhead[RO]
 {\sen\fontsize{18pt}{18pt}\selectfont
-  \color{vol}{prequel}
-  \ab\fontsize{18pt}{18pt}\selectfont
-  \color{vol}{\textbf{(P)}}
-  \\[-18pt]
+    \color{vol}{prequel}
+    \ab\fontsize{18pt}{18pt}\selectfont
+    \color{vol}{\textbf{(P)}}
+    \\[-18pt]
 }
 \fancyhead[LE]
 {\sen\fontsize{18pt}{18pt}\selectfont
-  \color{vol}{\textbf{prequelle}}
-  \ab\fontsize{18pt}{18pt}\selectfont
-  \color{vol}{\textbf{(P)}}
-  \\[-18pt]}
+    \color{vol}{\textbf{prequelle}}
+    \ab\fontsize{18pt}{18pt}\selectfont
+    \color{vol}{\textbf{(P)}}
+    \\[-18pt]}
 % Chân trang
 \fancyfoot{}
 \fancyfoot[CO, CE]{\thepage}
@@ -319,20 +319,20 @@
 \vspace*{\fill}
 \noindent
 \begin{minipage}[c][0.25\textheight][b]{\textwidth}
-  \centering
-  \includegraphics[width=12cm]{../../../Logo/mnt.png}
-  \vspace{30pt} % Khoảng cách từ logo xuống tâm trang
+    \centering
+    \includegraphics[width=12cm]{../../../Logo/mnt.png}
+    \vspace{30pt} % Khoảng cách từ logo xuống tâm trang
 \end{minipage}\par
 \nointerlineskip
 \noindent
 \begin{minipage}[c][0.25\textheight][t]{\textwidth}
-  \vspace{30pt} % Khoảng cách từ tâm trang xuống phần chữ
-  \centering
-  {\huge \color{vol}{{\vnmsans Quyển Tiền truyện}}} \vspace{15pt}
+    \vspace{30pt} % Khoảng cách từ tâm trang xuống phần chữ
+    \centering
+    {\huge \color{vol}{{\vnmsans Quyển Tiền truyện}}} \vspace{15pt}
 
-  {\fontsize{50pt}{50pt}\selectfont \color{vol}{\vnmdisp NHỮNG CÂU CHUYỆN THƯỜNG NHẬT\\CỦA VU NỮ}}\vspace{15pt}
+    {\fontsize{50pt}{50pt}\selectfont \color{vol}{\vnmdisp NHỮNG CÂU CHUYỆN THƯỜNG NHẬT\\CỦA VU NỮ}}\vspace{15pt}
 
-  {\Large \color{vol}{\vnmsans (2018 - 2019)}}
+    {\Large \color{vol}{\vnmsans (2018 - 2019)}}
 \end{minipage}
 \vspace*{\fill}
 
@@ -340,8 +340,8 @@
 \renewcommand{\contentsname}
 {\centering\vnmsans\Large\textcolor{vol}{Mục lục}}
 {
-  \hypersetup{linkcolor=black}
-  \tableofcontents
+    \hypersetup{linkcolor=black}
+    \tableofcontents
 }
 %=======================LỜI NÓI ĐẦU=========================
 \newpage

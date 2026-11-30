@@ -1,0 +1,56 @@
+\documentclass[../main.tex]{subfiles}
+\begin{document}
+%==========================================TIÊU ĐỀ TẬP========================================
+\begin{table}[h]
+  \begin{adjustwidth}{-1cm}{}
+    \begin{tabular}{>{\centering\arraybackslash}p{6cm}|>{\raggedright\arraybackslash}p{12.5cm}}
+      \multirow{5}{6cm}
+      % Cột bên trái: ÉPISODE và số tập
+      {\centering
+        {\\[-40pt]
+          {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{eptype}{white}
+              {\flaregothic ÉPISODE}}\\[12pt]
+            {\fontsize{72pt}{72pt}\selectfont{\outlinetext[1]{epnum}{white}
+                {\burbank 156}}
+            }}
+          \\[8pt]
+          \hrule
+          \vspace{8pt}
+          {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{eptype}{white}
+              {\flaregothic SPÉCIAL}}\\[12pt]
+            {\fontsize{72pt}{72pt}\selectfont{\outlinetext[1]{epnum}{white}
+                {\burbank XXX}}
+            }}\\[6pt]
+          {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{epnum}{white}{\cafeteria (S-30)}}}\\[18pt]
+          {\fontsize{14pt}{14pt}\selectfont{\outlinetext[1]{epattr}{white}{\flaregothic COMPILATION}}}\\
+          % {\fontsize{18pt}{18pt}\selectfont{\outlinetext[1]{epattr}{white}{\flaregothic [II]}}}\\
+          \color{black}
+        }
+      }
+       &
+      % Dòng thứ nhất: tên tập tiếng Nhật
+      {\fotskip\fontsize{18pt}{18pt}\selectfont みんなが\ruby{注}{ちゅう}\ruby{目}{もく}したシーン\topten}                  \\[6pt]
+      % Dòng thứ hai: tên tập tiếng Anh
+       & {\cafeteria\fontsize{18pt}{18pt}\selectfont Highlight Scenes}              \\[4pt]
+      % Dòng thứ ba: tên tập tiếng Việt
+       & {\vnmsans\fontsize{18pt}{18pt}\selectfont Top 10 các cảnh đáng chú ý nhất}             \\[8pt]
+      % Dòng thứ tư: Nhân vật xuất hiện
+       & {\caviar{\fontsize{14pt}{14pt}\selectfont Nhân vật: \emp{sora1}}} \\
+      % Dòng thứ năm (nếu có): Nhân vật chỉ xuất hiện trong Omake
+       & {\abv Truyện phụ:} \emp{okayu}
+      \\[8pt]
+      % Dòng cuối cùng: Thời gian diễn ra của tập (thường sẽ là ngày phát hành)
+       & {\sen\fontsize{16pt}{16pt}\selectfont Mốc thời gian: 08/05/2022}  \\[18pt]
+    \end{tabular}
+  \end{adjustwidth}
+\end{table}
+%=========================================TRUYỆN CHÍNH========================================
+\color{black}
+
+\txtbx[2]
+{{\color{vol} \uline{Tóm tắt:}} ???}
+
+%==========================================TRUYỆN PHỤ=========================================
+\omk
+
+\end{document}

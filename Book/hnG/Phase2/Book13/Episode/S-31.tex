@@ -2,55 +2,538 @@
 \begin{document}
 %==========================================TIÊU ĐỀ TẬP========================================
 \begin{table}[h]
-  \begin{adjustwidth}{-1cm}{}
-    \begin{tabular}{>{\centering\arraybackslash}p{6cm}|>{\raggedright\arraybackslash}p{12.5cm}}
-      \multirow{5}{6cm}
-      % Cột bên trái: ÉPISODE và số tập
-      {\centering
-        {\\[-40pt]
-          {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{eptype}{white}
-              {\flaregothic ÉPISODE}}\\[12pt]
-            {\fontsize{72pt}{72pt}\selectfont{\outlinetext[1]{epnum}{white}
-                {\burbank 172}}
-            }}
-          \\[8pt]
-          \hrule
-          \vspace{8pt}
-          {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{eptype}{white}
-              {\flaregothic SPÉCIAL}}\\[12pt]
-            {\fontsize{72pt}{72pt}\selectfont{\outlinetext[1]{epnum}{white}
-                {\burbank XXXI}}
-            }}\\[6pt]
-          {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{epnum}{white}{\cafeteria (S-31)}}}\\[18pt]
-          % {\fontsize{14pt}{14pt}\selectfont{\outlinetext[1]{epattr}{white}{\flaregothic FIN DE TOME !}}}\\
-          {\fontsize{18pt}{18pt}\selectfont{\outlinetext[1]{epattr}{white}{\flaregothic FIN DE TOME !}}}\\
-          \color{black}
-        }
-      }
-       &
-      % Dòng thứ nhất: tên tập tiếng Nhật
-      {\fotskip\fontsize{18pt}{18pt}\selectfont この\ruby{人}{ひと}たちこのあと\ruby{行}{ゆく}\ruby{方}{え}\ruby{不}{ふ}\ruby{明}{めい}になります}                  \\[6pt]
-      % Dòng thứ hai: tên tập tiếng Anh
-       & {\cafeteria\fontsize{18pt}{18pt}\selectfont Going Missing?}              \\[4pt]
-      % Dòng thứ ba: tên tập tiếng Việt
-       & {\vnmsans\fontsize{18pt}{18pt}\selectfont Lênh đênh trên biển cùng UMISEA}             \\[8pt]
-      % Dòng thứ tư: Nhân vật xuất hiện
-       & {\caviar{\fontsize{14pt}{14pt}\selectfont Nhân vật: \emp{kuon2} \emp{naomi2} \emp{game} \emp{aqua} \emp{marine} \emp{ina} \emp{gura} \emp{chloe}}} \\
-      % Dòng thứ năm (nếu có): Nhân vật chỉ xuất hiện trong Omake
-      %  & {\abv Truyện phụ:} \emp{okayu}
-      \\[8pt]
-      % Dòng cuối cùng: Thời gian diễn ra của tập (thường sẽ là ngày phát hành)
-       & {\sen\fontsize{16pt}{16pt}\selectfont Mốc thời gian: 28/08/2022}  \\[18pt]
-    \end{tabular}
-  \end{adjustwidth}
+    \begin{adjustwidth}{-1cm}{}
+        \begin{tabular}{>{\centering\arraybackslash}p{6cm}|>{\raggedright\arraybackslash}p{12.5cm}}
+            \multirow{5}{6cm}
+            % Cột bên trái: ÉPISODE và số tập
+            {\centering
+                {\\[-40pt]
+                    {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{eptype}{white}
+                            {\flaregothic ÉPISODE}}\\[12pt]
+                        {\fontsize{72pt}{72pt}\selectfont{\outlinetext[1]{epnum}{white}
+                                {\burbank 172}}
+                        }}
+                    \\[8pt]
+                    \hrule
+                    \vspace{8pt}
+                    {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{eptype}{white}
+                            {\flaregothic SPÉCIAL}}\\[12pt]
+                        {\fontsize{72pt}{72pt}\selectfont{\outlinetext[1]{epnum}{white}
+                                {\burbank XXXI}}
+                        }}\\[6pt]
+                    {\fontsize{20pt}{20pt}\selectfont{\outlinetext[1]{epnum}{white}{\cafeteria (S-31)}}}\\[18pt]
+                    {\fontsize{18pt}{18pt}\selectfont{\outlinetext[1]{epattr}{white}{\flaregothic FIN DE TOME !}}}\\
+                    \color{black}
+                }
+            }
+             &
+            % Dòng thứ nhất: tên tập tiếng Nhật
+            {\fotskip\fontsize{18pt}{18pt}\selectfont この\ruby{人}{ひと}たちこのあと\ruby{行}{ゆく}\ruby{方}{え}\ruby{不}{ふ}\ruby{明}{めい}になります}                                                 \\[6pt]
+            % Dòng thứ hai: tên tập tiếng Anh
+             & {\cafeteria\fontsize{18pt}{18pt}\selectfont Going Missing?}                                                                                                     \\[4pt]
+            % Dòng thứ ba: tên tập tiếng Việt
+             & {\vnmsans\fontsize{18pt}{18pt}\selectfont Lênh đênh trên biển cùng UMISEA}                                                                                      \\[8pt]
+            % Dòng thứ tư: Nhân vật xuất hiện
+             & {\caviar{\fontsize{14pt}{14pt}\selectfont Nhân vật: \emp{kuon2} \emp{naomi2} \emp{miyako} \emp{game} \emp{aqua} \emp{marine} \emp{ina} \emp{gura} \emp{chloe}}} \\
+            % Dòng cuối cùng: Thời gian diễn ra của tập (thường sẽ là ngày phát hành)
+             & {\sen\fontsize{16pt}{16pt}\selectfont Mốc thời gian: 28/08/2022}                                                                                                \\[18pt]
+        \end{tabular}
+    \end{adjustwidth}
 \end{table}
 %=========================================TRUYỆN CHÍNH========================================
 \color{black}
 
-\txtbx[2]
-{{\color{vol} \uline{Tóm tắt:}} ???}
+\txtbx[2]{
+    {\color{vol} \uline{Tóm tắt:}} Con tàu buồm kiêu hãnh của nhóm UMISEA mang theo Kuon, Naomi, ba mẹ con cẩu tộc cùng bốn cô gái idol rẽ sóng trở về đất liền sau chuyến chu du ngoài khơi. Thế nhưng, giữa muôn trùng sóng dữ, một bóng đen nhỏ nhoi bơi ngoi ngóp kêu cứu bất ngờ xuất hiện: đó chính là cô nàng cá voi sát thủ Sakamata Chloe. Hóa ra vì thói ngủ nướng trong căn biệt thự gỗ AKUKIN, Chloe đã bị cả đoàn ``bỏ quên'' lại trên hoang đảo và phải bơi thục mạng đuổi theo tàu suốt từ sáng sớm, để rồi vô tình chạm trán con quái vật Cua sấu khổng lồ từng gây náo loạn năm nào. Đứng trước tình thế ngàn cân treo sợi tóc, Thuyền trưởng Marine cùng toàn đội buộc phải dốc toàn lực cho một cú húc tàu sinh tử, mở ra hồi kết đầy bất ngờ cho chuyến hải trình mùa hè\dots
+}
+
+Mọi chuyện bắt đầu từ một chuỗi biến cố dở khóc dở cười kéo dài suốt cả tuần lễ vừa qua: con tàu cướp biển mua trả góp ba mươi sáu tháng của Thuyền trưởng Marine bất ngờ phát nổ giữa đại dương, cuốn phăng toàn bộ nhóm Kuon dạt vào một hòn đảo hoang vu không dấu chân người. Tại nơi rừng thiêng nước độc ấy, họ đã cùng nhau vượt qua muôn vàn gian nan, từ việc nung thạch anh dựng nên căn biệt thự gỗ AKUKIN kiên cố, cho đến chuyến lặn sâu bốn nghìn mét đầy hiểm nguy để bảo vệ bí mật tranh thuở pre-debut của Ina dưới đáy vực thẳm. Đỉnh điểm là buổi hòa nhạc mini thăng hoa rực rỡ với ca khúc \textit{浸食!! 地球全域全おーしゃん}, giúp hóa giải lời nguyền dang dở của đoàn thủy thủ nơi Tam giác Quỷ Bermuda và trao tặng cho họ con tàu buồm kiêu hãnh này.
+
+\begin{center}
+    \textit{(Để theo dõi trọn vẹn chuyến phiêu lưu sinh tồn đầy kịch tính, những tình huống trớ trêu và sự ra đời của nhóm UMISEA, độc giả có thể tìm đọc toàn bộ trong tập truyện đặc biệt \textbf{Book UMS: Hải trình đại dương cùng UMISEA}.)}
+\end{center}
+
+Đã ba ngày trôi qua kể từ đêm đại nhạc hội kỳ diệu giữa biển khơi.
+
+Giờ đây, trên con tàu buồm mang tên UMISEA đang căng gió rẽ sóng hướng về quê nhà, cả đoàn người gồm mười thành viên đang tận hưởng những ngày lênh đênh thanh bình hiếm hoi.
+
+Họ không còn phải bận tâm về vấn đề lương thực hay nước uống dự trữ. Sau màn trình diễn idol đỉnh cao của bốn cô gái biển cả, bằng một sự huyền diệu nào đó, toàn bộ khoang hàng của con tàu ma đã được lấp đầy bởi những kiện lương khô, hoa quả tươi và các thùng nước ngọt thơm mát. Đó tựa như những món quà tri ân chân thành nhất từ những linh hồn thủy thủ quá cố, những người đã được thưởng thức một buổi hòa nhạc tuyệt vời nhất trong cuộc đời lênh đênh của mình.
+
+Tuy nhiên, một câu hỏi lớn vẫn đang treo lơ lửng trên đầu họ: đến bao giờ con tàu này mới có thể cập bến an toàn?
+
+Đó là điều mà ngay cả trợ lý Game lẫn chuyên viên kỹ thuật cẩu tộc Kiri cũng chưa thể đưa ra câu trả lời chính xác, bởi hải đồ vùng biển này hoàn toàn mù mịt và chịu ảnh hưởng của những dòng hải lưu phức tạp. Thế nhưng, các cô gái dường như chẳng hề bận tâm đến điều đó. Đối với Marine, Aqua, Ina và Gura, việc được lênh đênh bên nhau thêm vài ngày giữa biển khơi bao la tựa như một kỳ nghỉ dưỡng kéo dài không hồi kết.
+
+Chỉ riêng chàng Tổng quản lý Hikawa Kuon cùng cô em gái nhỏ Naomi là ngày đêm mong ngóng được đặt chân lên nền đất liền thân thuộc. Kuon hoàn toàn không phản đối việc các cô gái giao lưu gắn kết, nhưng suốt cả tuần qua, từ đào đất, chặt cây, lặn biển cho đến dọn dẹp hậu trường, bản thân cậu đã kiệt sức đến mức chỉ muốn ``kết thúc chuyến đi mệt mỏi này càng nhanh càng tốt để về nhà ăn cơm mẹ nấu''.
+
+Trong suốt ba ngày vừa qua trên biển, để giết thời gian, cả nhóm đã bày ra đủ mọi trò tiêu khiển trên boong tàu. Phần lớn các trò nghịch ngợm đều do cô bé cá mập Gura đầu têu, và lúc nào cũng là Ina dịu dàng hoặc Kuon bất đắc dĩ đứng ra dẹp loạn.
+
+Thế nhưng, cũng có những khoảnh khắc vô cùng bổ ích. Điển hình là việc Kuon đích thân mở lớp dạy tiếng Nhật cấp tốc cho nàng ``Bạch tuộc'' và nàng Cá mập.
+
+Trộm vía là hai cô gái nhánh tiếng Anh tiếp thu nhanh đến mức đáng kinh ngạc. Chỉ sau một ngày ngắn ngủi, họ đã có thể bập bẹ nói được một vài câu chào hỏi và giao tiếp cơ bản.
+
+Thậm chí, Gura còn học được cả cái thói quen than vãn đầy bất lực của chàng Tổng quản lý mỗi khi kiệt sức. Cô bé liếc mắt sang bên phải, ngón tay nhỏ nhắn chỉ về phía người bạn đồng hành của mình, cất giọng ngân nga bằng thứ tiếng Nhật lơ lớ đầy vẻ mỉa mai: ``\dots Và rồi một\~{} lúc\~{} sau\~{}\dots''
+
+Ina ngạc nhiên tròn xoe mắt: ``\eng{Bà học được câu tiếng Nhật đó ở đâu ra vậy Gura?}''
+
+Nàng Cá mập khúc khích cười, nhún nhảy tại chỗ: ``\eng{Ở Shibuya! A, và học lỏm từ Kuon-senpai nữa đấy!}''
+
+\img{s-31a}
+
+Nàng tóc tím ái ngại nhìn sang chàng trai đang nằm ngửa bụng trên sàn gỗ boong tàu. Kuon nhắm nghiền hai mắt, hai tay buông thõng sang hai bên, khóe miệng vẫn thỉnh thoảng lẩm bẩm như người mất hồn: ``Một lúc sau\dots\ Một lúc sau nữa\dots\ Rồi lại một lúc sau nữa\dots''
+
+Cảnh tượng ấy khiến Ina toát mồ hôi hột vì lo lắng: ``\eng{Anh ấy có ổn không vậy mọi người\dots?}''
+
+Từ mặt chiếc đồng hồ trên cổ tay Kuon, Game cất giọng trầm trồ đầy sự cảm thông: ``Cậu ta sẽ ổn thôi. Nhớ đất liền quá hóa rồ đấy mà. Cũng hệt như tình trạng của Houshou-san đằng kia thôi.''
+
+Ngồi cạnh anh trai, cô bé Naomi lon ton dùng hai bàn tay nhỏ xíu nhẹ nhàng xoa bóp trán cho Kuon, giọng nói ngây thơ cất lên an ủi: ``Onii-chan ráng chịu khó một chút nha, Game-san bảo tàu đang đi đúng hướng rồi mà.''
+
+Cách đó vài bước chân, mẹ con cẩu tộc cũng đang bận rộn với công việc thường nhật. Hầu gái trưởng Miyako cung kính bưng khay trà gừng nóng nghi ngút khói lại gần, trong khi Toa và Kiri đang cùng nhau kiểm tra các nút thắt dây neo quanh cột buồm chính.
+
+Cặp bạn thân Ina và Gura tò mò dõi mắt nhìn về phía mạn thuyền. Tại đó, nàng Thuyền trưởng tóc nâu đỏ đang ngồi gác chân lên lan can hóng gió, ánh mắt đượm buồn nhìn ra mặt biển xanh thẳm rồi ngước lên ngắm nhìn những đám mây trắng lững lờ trôi. Marine khẽ buông một tiếng thở dài thườn thượt, giọng điệu tỏ vẻ nhung nhớ da diết: ``Mình nhớ đất liền quá đi mất\dots\ Thật da diết làm sao\dots''
+
+\img{s-31b}
+
+Thế nhưng, vừa dứt lời, nàng Hải tặc lập tức bị Gura và Kuon đồng loạt liếc xéo bằng ánh mắt hình viên đạn.
+
+Cậu Tổng nằm bệt dưới sàn nhưng vẫn cố ngóc đầu dậy phản pháo: ``Câu đó phải để anh nói mới đúng chứ Senchou. Mới ba hôm trước, ai là người vừa bô bô cái miệng nằng nặc đòi giương buồm đi thám hiểm tiếp hả?''
+
+Gura bĩu môi hùa theo: ``\eng{Hừ. Mọi người mau nghe chị cosplayer này đang cố gắng cứu vãn cả cái bối cảnh vô thực kia nói gì kìa.}''
+
+Game cũng không bỏ lỡ cơ hội châm chọc: ``Thì cô ấy vốn dĩ là một cosplayer bảy mươi tuổi thích hoài niệm mà, có gì lạ lẫm đâu cơ chứ.''
+
+Toa và Naomi nghe thấy thế liền bụm miệng cười khúc khích, khiến Marine dù bên ngoài vẫn cố gồng mình giữ vẻ điềm đạm quý phái của một thuyền trưởng, nhưng bên trong thì lồng ngực đã bắt đầu sôi sục vì tức nghẹn họng, nhất là khi bị gán cho cái danh xưng ``bà cụ cosplayer bảy mươi tuổi''.
+
+Tuy nhiên, Ina lúc này đang đứng tựa vào mạn thuyền bỗng khựng lại. Cô nàng giơ tay chỉ thẳng ra vùng biển phía xa, cất giọng lắp bắp đầy kinh ngạc: ``\eng{S-Senchou! Kuon-senpai! Nhìn kìa!}''
+
+Tiếng gọi thất thanh của nàng Bạch tuộc lập tức thu hút sự chú ý của toàn bộ boong tàu. Marine vẫn giữ tư thế tạo dáng oai vệ, mắt liếc sang bên trái, trong khi Kuon lồm cồm ngồi dậy: ``Chuyện gì thế Ina-chan?''
+
+``\eng{Có cái gì đó cực kỳ to lớn đang bơi lại gần chúng ta kìa!}''
+
+Nàng tóc tím mở to hai mắt, ngón tay run rẩy chỉ về phía những gợn sóng cuồn cuộn đang rẽ nước tiến lại với tốc độ chóng mặt. Khi Kuon, Marine cùng mọi người bước vội ra lan can nhìn xuống, tất cả đều đồng loạt chết lặng.
+
+Kuon trố mắt thốt lên: ``Vãi chưởng thật chứ\dots''
+
+Marine hoảng loạn ôm chặt lấy chiếc mũ hải tặc: ``\textbf{Cái\dots\ Cái quái thai gì thế kia!?}''
+
+Trước mắt họ, một sinh vật khổng lồ với lớp mai cứng màu đỏ rực như cua luộc, nhưng lại sở hữu một chiếc đuôi dài ngoằng gai góc và cái mõm cá sấu lởm chởm hàng trăm chiếc răng nanh sắc nhọn, đang chồm lên khỏi mặt nước biển.
+
+\img{s-31c}
+
+Aqua vừa chạy từ khoang nghỉ lên, vừa nhìn thấy bóng dáng quái dị ấy liền nhảy cẫng lên reo to: ``Một con cá sấu có bảy mươi phần trăm là cua kìa!''
+
+Kuon nhìn chằm chằm vào cái mõm cá sấu đang ngoác rộng, trong đầu cậu bỗng lóe lên một ký ức xa xăm: ``\dots\ Khoan đã nào! Chẳng phải là cái con quái thai mà em cùng với Okayu-chan và Ayame-chan từng câu dính ngoài biển hồi hai năm trước trong chuyến đi săn cua\footnote{{\flaregothic ÉPISODE 41}, quyển số Ba.} đó sao!?''
+
+Nàng Hầu gái đập hai tay vào nhau tán thành nhiệt liệt: ``Chuẩn không cần chỉnh luôn anh ơi! Đúng là nó rồi!''
+
+Từ mặt đồng hồ của Kuon, trợ lý Game cũng giật mình thảng thốt kêu lên: ``Ủa từ từ đã! Chẳng phải chính là cái con `Cua sấu' từng tự xưng là trưởng nhóm Crabby, dắt theo tượng Moai với máy cắt cỏ làm loạn đòi lập ban nhạc rock ở văn phòng hồi EXPO\footnote{{\flaregothic ÉPISODE 150}, quyển Mười Hai} sao!? Sao giờ nó lại phổng phao, to đùng đoàng như quái vật thời tiền sử thế này!?''
+
+Toa lăm lăm cây xà beng trong tay, hai tai chó dựng đứng đầy hoang mang: ``Sinh vật kỳ dị thế này mà cũng tồn tại trên đời sao trời\dots''
+
+Kiri nâng thiết bị quét sóng âm lên, chăm chú nhìn vào màn hình hiển thị: ``Dữ liệu sinh trắc học hoàn toàn trùng khớp với loài giáp xác lai bò sát ăn thịt thưa Cậu chủ. Nhưng mà khoan đã\dots\ ở ngay phía dưới mũi con quái vật, em phát hiện có một vật thể sống nhỏ bé đang di chuyển liên tục!''
+
+Kuon cau mày rướn người nhìn xuống: ``Ở đâu cơ Kiri?''
+
+Gura nheo mắt nhìn qua làn bọt sóng trắng xóa, đột nhiên reo lên: ``\eng{A! Một đứa trẻ mà không có phần nào là con cá voi sát thủ nữa kìa!}''
+
+\img{s-31d}
+
+Kuon bất giác ngẩn người: ``\dots\ Ồ. Cơ mà có nhất thiết phải đi khịa một người lười tắm như em ấy không Gura?''
+
+Game càu nhàu: ``Chính cậu ban nãy cũng vừa khịa cô ấy đấy thôi. Nhưng mà lạ thật đấy, sao cô ấy lại có mặt ở giữa biển khơi thế này?''
+
+Từ khoảng cách vài chục mét dưới mặt nước, một bóng dáng quen thuộc với mái tóc xám ướt sũng đang quẫy đạp hai chân cật lực, miệng liên hồi gào khóc thảm thiết: ``\textbf{Poe\dots! Poe\dots! Sao mọi người lại bở rơi tôi thế này hả!? Mọi người đúng là xấu tính!}''
+
+Đó chính là Sakamata Chloe.
+
+Trái ngược với sự hoảng hốt tột độ của mọi người trên thuyền, nàng Hầu gái Aqua lại chắp hai tay trước ngực, đôi mắt long lanh ngập tràn niềm hãnh diện như một người mẹ chứng kiến con mình khôn lớn: ``Nó đã to lớn và trưởng thành đến nhường này rồi sao\dots''
+
+Cả Marine lẫn Kuon không hẹn mà gặp, lập tức đồng thanh quát to vào tai cô nàng: ``\textbf{Giờ không phải là lúc để chị/em cảm thấy tự hào về đứa con cưng biến dị đó đâu!!}''
+
+\img{s-31e}
+
+Thế nhưng, nhìn bóng dáng cô nàng cá voi sát thủ đang bơi thục mạng trong sự hoảng loạn tột cùng phía trước cái mõm há hốc của con quái vật cua sấu, Kuon bỗng sực nhớ ra một điều gì đó vô cùng bất thường. Cậu quay phắt sang nhìn toàn bộ mọi người trên boong tàu, sắc mặt bỗng chốc trắng bệch ``Khoan\dots\ Khoan đã nào mọi người! Sáng sớm nay lúc nhổ neo con tàu UMISEA rời đảo hoang\dots\ có ai gọi Chloe dậy không thế!?''
+
+Toa giật bắn mình, hai tai chó cụp xuống ngơ ngác: ``Ủa\dots\ Em tưởng Marine-san đã điểm danh đủ quân số rồi chứ ạ!?''
+
+Marine hai tay ôm đầu xua lia lịa: ``Đâu có! Lúc đó tôi bận chỉnh lại buồm, cứ đinh ninh là Miyako-chan đã đánh thức em ấy dậy rồi chứ!?''
+
+Hầu gái trưởng Miyako khẽ cúi đầu tạ lỗi, giọng điệu đầy vẻ áy náy: ``Thành thật tạ lỗi cùng Cậu chủ\dots\ Sáng sớm nay em mải kiểm kê khoang thực phẩm và chuyển hành lý của ngài, lại thấy Naomi-sama đã lên tàu nên cứ ngỡ Sakamata-sama cũng đã theo sau rồi ạ\dots''
+
+Bé út Naomi ôm chặt lấy vạt áo Kuon, khuôn mặt nhỏ nhắn mếu máo: ``Hèn chi lúc nãy Naomi tìm Chloe-oneechan khắp các phòng ngủ dưới khoang tàu mà không thấy đâu cả\dots''
+
+Kuon đứng chết lặng giữa boong tàu, hai bàn tay ôm chặt lấy đầu rên rỉ trong sự tuyệt vọng: ``Trời đất quỷ thần ơi\dots\ Chúng ta đã bỏ quên em ấy lại trên đảo hoang thật rồi!! Và em ấy đã\dots\ một thân một mình bơi thục mạng vượt đại dương đuổi theo con tàu suốt ba ngày liền đấy à!?''
+
+Ai nấy trên tàu đều toát mồ hôi lạnh trước sự thật trớ trêu đến khó tin ấy. Thì ra trong lúc cô nàng cá voi sát thủ dốc hết sức bình sinh bơi đuổi theo con tàu buồm, mùi hương đặc trưng cùng sự quẫy đạp dữ dội của cô đã vô tình đánh thức con quái thú Cua sấu đang ngủ say dưới đáy biển, biến chuyến vượt biển đuổi tàu thành một màn rượt đuổi sinh tử nghẹt thở.
+
+``Cậu có nghĩ là nó sẽ tấn công và nuốt chửng con tàu này không Kuon-user?'' trợ lý Game lên tiếng hỏi với giọng điệu vô cùng dè dặt.
+
+Kuon đứng đó trầm ngâm suy tính. Với nàng Thuyền trưởng Marine, nỗi sợ hãi bỗng chốc lấn át lý trí, cô nàng cuống cuồng giậm chân: ``Chúng ta phải chạy thôi! Mau quay đầu tàu chạy trốn đi mọi người ơi--''
+
+Thế nhưng, cô nàng chưa kịp bước đi thì đã bị Ina nhanh tay túm chặt lấy vạt áo choàng giữ lại.
+
+Cậu Tổng lắc đầu dứt khoát: ``Không chạy được đâu Senchou. Con quái vật kia bơi nhanh gấp ba lần con tàu này, và quan trọng nhất là chúng ta đang ở giữa biển khơi, chạy đằng trời à?''
+
+Ina siết chặt quyền trượng: ``\eng{Đúng vậy đấy Senchou. Ưu tiên số một lúc này là phải cứu Chloe-chan trước đã!}''
+
+Kuon gật đầu đồng tình: ``Chính xác. Chúng ta tuyệt đối không thể bỏ mặc con bé được!''
+
+Quay sang phía mẹ con cẩu tộc, cậu Tổng quản lý lập tức phân công nhiệm vụ dã chiến: ``Toa, Naomi, hai đứa mau chạy xuống khoang hàng lấy cuộn dây thừng cứu sinh và mấy chiếc phao nổi ra đây cho anh! Kiri, em vào buồng lái phụ kiểm tra thông số máy quét và công suất động cơ cùng Game! Miyako-san, làm phiền em chuẩn bị sẵn túi cứu thương dã chiến và chăn ấm giúp anh!''
+
+``Rõ thưa Cậu chủ!''
+
+Ba mẹ con cẩu tộc cùng bé út Naomi đồng thanh đáp lời. Không chút chần chừ, Toa thoăn thoắt vác thanh xà beng sắt trên vai, nắm tay Naomi lao nhanh xuống cầu thang hầm tàu. Chỉ chưa đầy nửa phút sau, hai cô bé đã hớt hải khiêng lên boong một cuộn dây thừng bện gai to bản cùng hai chiếc phao cứu sinh màu cam dạ quang.
+
+Miyako với phong thái điềm tĩnh và mực thước của một hầu gái trưởng, lập tức tiến lại mạn thuyền, thuần thục buộc chặt đầu mối dây thừng vào chốt sắt kiên cố của cột buồm chính, vừa nhẹ nhàng căn dặn hai cô bé: ``Toa, con đứng ở mạn trái ghì dây neo. Naomi-sama, xin người hãy đứng sau lưng em để tránh bị áp lực sóng biển hắt trúng ạ.''
+
+Naomi ôm chặt chiếc phao cứu sinh trước ngực, tuy khuôn mặt nhỏ nhắn có chút tái mét vì sợ hãi trước hình thù gớm ghiếc của con quái thú, nhưng đôi mắt vẫn ánh lên sự kiên định: ``Chloe-oneechan, ráng lên! Bọn em quăng dây cứu chị đây nè!''
+
+Trong khi đó, ở buồng lái phụ, Kiri thoăn thoắt bấm các phím điều khiển trên bảng mạch thạch anh, kết nối trực tiếp với trợ lý Game qua sóng vô tuyến nội bộ: ``Game-san, tôi đã kích hoạt hệ thống radar tần số cao! Con quái vật đang duy trì tốc độ hai mươi lăm hải lý một giờ, cự ly tiếp cận chỉ còn chưa đầy tám mươi mét!''
+
+Từ mặt đồng hồ trên cổ tay Kuon, Game cất giọng trầm trồ: ``Tốt lắm nhóc Kiri. Tọa độ xung kích rất rõ ràng rồi đấy.''
+
+Nhận thấy mọi người đều đã vào vị trí sẵn sàng tác chiến, vị Trợ lý ảo khẽ liếc nhìn nàng hải tặc vẫn đang đứng chết trân run rẩy ở giữa boong tàu: ``Sao các người không thử hỏi vị Thuyền trưởng vĩ đại của chúng ta xem ta sẽ làm gì tiếp theo nhỉ?''
+
+Vừa dứt lời, toàn bộ ánh mắt trên tàu đều đồng loạt đổ dồn về phía Marine. Bị dồn vào chân tường, cô nàng đảo mắt tìm đường thoái lui, nhưng lập tức bị Kuon bắt bài: ``Em là thuyền trưởng của con tàu này đấy Senchou à. Mau ra chỉ thị tác chiến đi chứ!''
+
+\img{s-31f}
+
+Biết rằng không thể trốn tránh trách nhiệm được nữa, Marine đành phải hắng giọng, cố gồng mình tạo vẻ đanh thép nhất có thể, chỉ tay về phía mặt biển hét lớn: ``\textbf{Gura! Inanis-chan! Hai đứa mau nhảy xuống kia chiến đấu tiêu diệt con quái vật đó đi!}''
+
+Mệnh lệnh vừa phát ra lập tức nhận về một làn sóng xỉa xói không thương tiếc từ chính các thuyền viên.
+
+Gura khoanh tay bĩu môi: ``\eng{Chị không định tự mình làm cái gì sao Senchou?}''
+
+Game thở dài ngao ngán: ``Đúng là thùng rỗng kêu to mà\dots''
+
+Ina đưa tay lên trán lắc đầu: ``\eng{Thuyền trưởng nào trên đời này cũng chỉ giỏi đùn đẩy trách nhiệm như thế cả sao? Thật đáng thất vọng quá đi thôi\dots}''
+
+Toa đang giữ dây thừng cũng bĩu môi hùa theo: ``Thuyền trưởng gì mà nhát gan hơn cả thỏ đế thế này trời\dots''
+
+Kuon bồi thêm một cú chốt hạ: ``Em còn thua cả mấy bác `Nói-và-Làm' ở quê anh nữa đấy Senchou à\dots''
+
+Bị cả nhóm đồng thanh tổng sỉ vả vì tội ``chỉ giỏi võ mồm'', lòng tự ái của nàng hải tặc bỗng chốc bùng cháy dữ dội. Marine hầm hập lao thẳng tới chiếc bánh lái gỗ mà Kuon đã gia cố bên ngoài mạn tàu, hai tay siết chặt lấy vành lái: ``Được lắm! Chị sẽ tự mình điều khiển con tàu này đâm nát nó ra thành từng mảnh, được chưa hả!?''
+
+\img{s-31h}
+
+Gura lập tức phấn khích vỗ tay đôm đốp: ``\eng{A, tức là chị sẽ bẻ lái con thuyền này rồi húc sầm một cú chí mạng vào đầu nó chứ gì? Nghe ngầu lòi ghê!}''
+
+Kuon toát mồ hôi hột nhìn nàng cá mập đang hào hứng diễn tả bằng cả cơ thể: ``Ờm\dots\ nghe thì có vẻ dũng cảm đấy, nhưng anh thấy đó là một ý tưởng tồi tệ hết chỗ nói\dots''
+
+``\eng{Vậy thì để em giữ chân nó lại nhé!}''
+
+Không để lãng phí thêm một giây phút nào, Ina cùng Gura đồng loạt tung mình nhảy vút xuống làn nước biển sâu thẳm.
+
+Marine thảng thốt nhìn hai bóng người vừa lao xuống biển, rồi quay sang cầu cứu cậu Tổng quản lý: ``Khoan đã nào Kuon-senpai! Anh mau làm gì đó đi chứ!''
+
+Đáp lại cô chỉ là một cái nhún vai đầy thản nhiên từ Kuon: ``Ơ hay, em là thuyền trưởng mà, sao lại cứ hỏi anh thế? Bọn anh chỉ ngoan ngoãn chấp hành theo đúng chỉ thị của em thôi.''
+
+Nàng Thuyền trưởng giậm chân bình bịch: ``Vậy thì anh tìm vũ khí tấn công nó đi chứ! Đạn đại bác hay mũi tên gì cũng được mà!''
+
+Cậu Tổng thở dài: ``Con tàu chở hàng này làm quái gì có vũ khí nào đâu cơ chứ!''
+
+Cùng lúc đó, Aqua đã kịp khoác lên mình bộ đồ bơi một mảnh, người đeo một chiếc phao cứu sinh màu cam nổi bật cùng chiếc kính lặn trên mắt, đứng sẵn bên mạn thuyền: ``Để chị bơi ra kéo Chloe-chan vào nhé!''
+
+\img{s-31g}
+
+Marine trố mắt nhìn bộ trang bị dã chiến của cô bạn thân: ``Chị có chắc là bộ đồ đó đủ an toàn để đối đầu với quái thú không đấy!?''
+
+Toa đứng cạnh vội hô to tiếp ứng: ``Aqua-senpai cố lên! Em giữ chắc đầu dây này rồi, chị cứ bơi ra túm lấy Chloe-sama kéo vào mạn thuyền, bọn em sẽ kéo cả hai người lên!''
+
+Naomi cũng giơ hai nắm tay nhỏ nhắn cổ vũ: ``Naomi đang giữ phao phụ chị nè!''
+
+Aqua giơ ngón tay cái ra hiệu an tâm, rồi không chút do dự lao mình xuống biển. Nàng Hầu gái lướt đi thoăn thoắt trên mặt nước, nhanh chóng tiếp cận cô nàng cá voi sát thủ đang kiệt sức.
+
+Trong khi đó, trên mạn thuyền, Toa cầm cây xà beng sắt gõ mạnh *KENG! KENG! KENG!* vào thành lan can kim loại để phát ra âm thanh vang dội nhằm đánh lạc hướng sự chú ý của con quái thú Cua sấu.
+
+Chưa kịp để Marine hoàn hồn, bóng dáng của chàng Tổng quản lý bỗng chốc biến mất khỏi boong tàu từ lúc nào. Cô nàng hoảng hốt chạy xộc ra mép lan can nhìn xuống mặt nước.
+
+Tại đó, một buồng lặn dã chiến mini hình con thoi được gia cố bằng hợp kim thạch anh đang lướt đi thoăn thoắt dưới đáy tàu buồm. Đó chính là Kuon. Thông qua ống phóng khí nén, một cuộn giấy nhỏ bắn vút lên boong tàu và rơi gọn vào tay Marine.
+
+Cô nàng vội vàng mở tung cuộn giấy ra xem. Bên trong là nét chữ viết vội của chàng Tổng quản lý:
+
+\txtbx{``Anh sẽ kích hoạt động cơ đẩy phản lực dưới đáy tàu để gia tốc tối đa cho em húc văng con cua đó! Cố lên Senchou!''}
+
+Từ buồng lái phụ, Kiri lập tức cất giọng báo cáo dõng dạc qua hệ thống đàm thoại: ``Báo cáo Thuyền trưởng Marine! Cậu chủ đã khóa khớp kết nối buồng lặn vào sống đáy thuyền! Hệ thống đẩy phản lực plasma thạch anh đã sẵn sàng một trăm phần trăm!''
+
+Marine vừa tức tối vừa cảm động, hai hàm răng nghiến chặt: ``Tại sao\dots\ Tại sao lúc nguy cấp nhất lại để một mình tôi đứng trên boong tàu thế này hả trời!?''
+
+*RẦM\dots\ RẦM\dots!!*
+
+Những tiếng động cơ và sóng nước va đập dữ dội bất thần dội thẳng vào màng nhĩ khiến cô nàng lập tức khựng lại.
+
+Ngước mắt nhìn lên, con quái vật Cua sấu khổng lồ đã bơi áp sát mạn tàu từ bao giờ. Mặc cho Ina dùng các xúc tu ma thuật trói chặt phần đuôi và Gura dùng đinh ba quấy nhiễu hai bên mắt, chiếc mõm cá sấu lởm chởm gai nhọn cùng hai chiếc càng cua đỏ rực to như hai tòa tháp vẫn giơ cao lên bầu trời, sẵn sàng bổ nhào xuống nghiền nát cả con thuyền lẫn nàng hải tặc đơn độc.
+
+Ở phía mạn thuyền, Toa cùng Naomi gồng hết sức bình sinh, hợp lực cùng Miyako kéo mạnh sợi dây thừng để lôi Aqua và Chloe vừa bám được vào phao cứu sinh áp sát vào gầm tàu an toàn.
+
+Hai mắt Marine mở to tròn xoe, con ngươi co giật liên hồi, hai hàm răng đánh vào nhau lập cập vì kinh hãi: ``Chết tiệt thật chứ\dots!''
+
+Nhận ra rằng bản thân đã bị dồn vào bước đường cùng và giờ đây chỉ còn đúng một mình chèo chống sinh mạng của cả đoàn, bản lĩnh hoang dại của một kẻ mang trong mình linh hồn của biển cả bỗng chốc bùng nổ dữ dội trong tim cô nàng.
+
+Miyako ôm chặt lấy Naomi nép vào góc cột buồm kiên cố, cất giọng nhắc nhở đanh thép: ``Toa, Kiri, bám chắc vào khung sắt! Thuyền trưởng sắp gia tốc rồi!''
+
+Marine siết chặt hai nắm đấm, hai mắt rực lên ngọn lửa quyết tâm ngút ngàn, dồn hết sức bình sinh ghì chặt lấy chiếc bánh lái gỗ: ``\textbf{Kệ mẹ các người hết đi!!}''
+
+Cô nàng gào lên một tiếng vang dội cả góc trời, bẻ ngoặt bánh lái hướng mũi tàu thẳng về phía con quái vật. Dưới đáy thuyền, buồng lặn của Kuon cùng hệ thống kích từ thạch anh do Game và Kiri điều phối đồng loạt kích hoạt công suất cực đại, đẩy con tàu buồm lao vút đi với tốc độ của một quả tên lửa rẽ sóng đại dương.
+
+Marine trừng trừng mắt nhìn thẳng vào hai chiếc càng khổng lồ đang giáng xuống, cất giọng hào sảng tuyên ngôn: ``Với tư cách là Thuyền trưởng của con tàu này, kể cả nếu ta có phải chìm sâu xuống đáy biển cùng nó\dots\ thì ta đây cũng không thể nào hạnh phúc hơn khi được kéo theo ngươi xuống chầu Diêm Vương cùng ta đâu con quái vật kia!!''
+
+Dồn toàn bộ trọng lượng cơ thể vào bánh lái, con tàu buồm lao thẳng vào mục tiêu với một lực đạo kinh thiên động địa.
+
+\img{s-31i}
+
+*RẦM--!!*
+
+Một tiếng va chạm khủng khiếp vang lên xé toạc bầu không khí. Cột sóng trắng xóa khổng lồ bốc cao hàng chục mét che khuất toàn bộ tầm nhìn. Không một ai biết chuyện gì đã xảy ra với con tàu, với Marine, hay với con quái thú Cua sấu kia.
+
+Mọi âm thanh hỗn loạn sau đó hoàn toàn chìm vào sự tĩnh lặng tuyệt đối.
+
+\ct
+
+\dots
+
+Một tiếng thở dài thườn thượt cất lên giữa không gian tĩnh mịch. Cùng với đó là giọng đối đáp quen thuộc của hai người đàn ông.
+
+Kuon mệt mỏi buông lời: ``\dots\ Ít nhất thì em cũng đã trưởng thành hơn một chút rồi đấy Senchou à.''
+
+Game cất giọng phụ họa qua loa đồng hồ: ``Con cua đột biến kia bị đánh bay xa cả trăm mét rồi. Giờ chúng ta phải tính sao đây?''
+
+Cậu Tổng gãi đầu: ``Con tàu va chạm mạnh quá nên bị hỏng nhẹ phần mũi buồm rồi, giờ quay về đất liền ngay cũng khó\dots\ Để anh xem nào\dots''
+
+Tiếng nói dịu dàng của nàng Hầu gái Aqua bỗng vang lên từ bên cạnh: ``Em nghĩ trước tiên chúng ta nên tìm một nơi nào đó để tạm nghỉ ngơi đã anh ơi.''
+
+Một chất giọng lười biếng quen thuộc khác cũng lập tức chêm vào: ``Em cũng đồng ý cả hai tay hai chân luôn đấy Kuon-senpai ạ! Một hòn đảo hoang hay bờ cát nào đó gần đây chẳng hạn\dots\ Poe\dots''
+
+Kuon ngửa mặt lên trời thở dài một hơi rõ dài: ``Lại đảo hoang nữa à\dots?''
+
+Thế nhưng nhìn thấy ai nấy đều ướt sũng và mệt mỏi rã rời, cậu Tổng quản cũng đành phải chiều theo ý họ. Nhờ sự trợ lực của buồng lặn và các mái chèo dã chiến, cả nhóm mười người cùng con tàu buồm đã an toàn dạt vào bờ cát của một hòn đảo nhỏ gần đó.
+
+Khoảnh khắc mũi tàu cắm vào bãi cát cạn, Kuon từ buồng lặn chui lên boong trong bộ đồ dã chiến ướt sũng. Cậu còn chưa kịp vuốt hết nước biển trên mặt thì một bóng hình nhỏ nhắn đã lao bổ tới.
+
+``Onii-chan!!''
+
+Naomi ôm chầm lấy hông anh trai, vùi mặt vào áo Kuon khóc nức nở vì sợ: ``Onii-chan có bị thương ở đâu không!? Ban nãy nghe tiếng va đập to khủng khiếp, Naomi cứ ngỡ anh bị con quái vật nuốt chửng mất rồi chứ!''
+
+Người anh trai dịu dàng ngồi xổm xuống, đưa tay xoa nhẹ đầu cô em gái nhỏ để dỗ dành: ``Anh không sao đâu, ngoan nào Naomi. Có buồng thạch anh bảo vệ rồi mà, anh đâu dễ bị hạ gục thế được.''
+
+Cách đó vài bước, Toa ngồi bệt xuống sàn gỗ boong tàu thở hồng hộc, chiếc đuôi chó sau lưng vẫy tít mừng rỡ. Cô giơ thanh xà beng sắt bị móp một góc lên ngắm nghía, cất giọng thán phục: ``Hú hồn chim én luôn á! Cú húc của Thuyền trưởng Marine uy lực dã man tàn bạo thật đấy! Lúc nãy con tàu lao đi với tốc độ bàn thờ, xém chút nữa là em văng tít ra ngoài biển rồi!''
+
+Miyako với phong thái điềm đạm thường ngày, nhanh chóng mở hộp cứu thương dã chiến, ân cần tiến lại kiểm tra từng người. Nàng hầu gái trưởng lấy khăn bông mềm cẩn thận lau khô tóc cho Naomi và Kuon, sau đó cẩn thận bôi thuốc sát trùng lên những vết trầy xước nhỏ trên cánh tay của Aqua và Chloe: ``May mắn là không ai gặp chấn thương nghiêm trọng. Xin Cậu chủ và các tiểu thư cứ yên tâm nghỉ ngơi, việc thu dọn và kiểm tra an toàn xin cứ để mẹ con em lo liệu ạ.''
+
+Kiri từ buồng lái bước ra, tay cầm máy quét báo cáo: ``Thưa Cậu chủ, phần sống mũi tàu bị nứt một mảng gỗ sồi, hai thanh giằng cột buồm phụ bị lỏng ốc vít do xung chấn va đập. Em và Game-san cần khoảng ba tiếng đồng hồ để gia cố lại bằng nẹp plasma thạch anh trước khi có thể nhổ neo tiếp ạ.''
+
+Nhìn quanh quất chỉ thấy vài rặng cây thấp và bờ cát thoai thoải, Kuon gật đầu đồng ý, nhưng rồi bỗng ngạc nhiên ngẫm nghĩ: ``Ủa mà khoan đã\dots\ Gura-chan với Ina-chan lại lủi đi đằng nào rồi nhỉ\dots?''
+
+\il
+
+Marine nằm sõng soài trên bãi cát vàng ấm áp, bất tỉnh nhân sự ước chừng đã hơn hai mươi phút kể từ thời điểm con tàu va chạm vào bờ.
+
+``Ưm\dots\ Đây là đâu thế này\dots?''
+
+\img{s-31j}
+
+Nàng Thuyền trưởng tóc nâu đỏ từ từ mở mắt ra. Đập vào tầm mắt cô là khoảng trời xanh ngắt, những đám mây trắng lững lờ trôi và ánh nắng ban mai chói chang rọi thẳng vào khuôn mặt.
+
+``Em ổn chứ Senchou?'' một giọng nói quen thuộc cất lên từ phía trên đỉnh đầu cô.
+
+``Tỉnh lại rồi đấy à?'' một giọng nói trầm ấm khác cũng đồng thời xuất hiện ở góc nhìn phía dưới.
+
+Không ai khác, đó chính là Aqua và Kuon. Nhưng không chỉ có hai người họ, xung quanh Marine lúc này là cả một vòng tròn quan tâm ấm áp của mọi người.
+
+Bé út Naomi đang ngồi xổm bên cạnh, hai tay cầm chiếc quạt lá dừa to tướng phe phẩy quạt mát cho Marine, khuôn mặt nhỏ nhắn mừng rỡ reo lên: ``Marine-oneechan tỉnh lại thật rồi nè! May quá, chị ấy chưa biến thành ma biển!''
+
+Miyako dịu dàng nâng đầu Marine dậy, cung kính dâng một chén nước dừa tươi còn ấm nóng: ``Xin mời Thuyền trưởng dùng chút nước ngọt để lấy lại sinh khí ạ. Ngài đã chiến đấu rất dũng cảm.''
+
+Toa thì vừa xoa bóp hai bắp tay mỏi nhừ cho nàng Hải tặc vừa tấm tắc khen ngợi không ngớt lời: ``Chị ngầu bá cháy bọ chét luôn đó Senchou! Lúc chị đứng ở bánh lái gào lên rồi đâm sầm vào con cua sấu khổng lồ, trông chị hệt như một nữ thần biển cả giáng trần luôn á!''
+
+Được cả nhà cẩu tộc lẫn Naomi khen ngợi hết lời, Marine lập tức phổng mũi tự đắc, bao nhiêu mệt mỏi và đau nhức toàn thân dường như tan biến sạch sành sanh. Cô nàng lồm cồm ngồi bật dậy, chống nạnh cười đắc ý: ``Hừm! Mọi người thấy sự lợi hại của Thuyền trưởng Houshou Marine này chưa nào!?''
+
+Thế nhưng khi nhìn ngó xung quanh, cô bỗng ngơ ngác: ``Ủa mà khoan\dots\ Rốt cuộc chuyện gì đã xảy ra thế này? Chúng ta đang ở đâu đây?''
+
+Khung cảnh xung quanh hiện ra với một bãi cát vàng trải dài, vài ba bụi cây dại chỉ cao ngang tầm đầu người và mặt biển xanh bao la. Cảnh tượng này giống hệt như lần đầu tiên họ bị sóng đánh trôi dạt vào hoang đảo cách đây một tuần.
+
+\img{s-31l}
+
+Chỉ có một điểm khác biệt duy nhất: hòn đảo này nhỏ bé hơn rất nhiều so với hòn đảo hoang mà họ từng sinh tồn.
+
+``Đây là một hòn đảo nhỏ gần đó mà Kuon-senpai và mọi người vừa đưa bọn em cập bờ đấy ạ,'' Chloe cất giọng lè nhè trả lời.
+
+Cô nàng cá voi sát thủ lúc này đang ngồi xếp bằng trên bãi cát. Naomi sau khi quạt cho Marine đã lon ton chạy lại ngồi xúm bên cạnh cô nàng Cá voi, hào hứng phụ giúp cô nàng nhặt từng chiếc vỏ sò lấp lánh và những cành cây khô cắm lên các đỉnh tháp của một công trình vĩ đại: một lâu đài cát khổng lồ.
+
+Đó là một tòa lâu đài cát đúng nghĩa đen, với đầy đủ các tháp canh nguy nga, hào nước uốn lượn, tường thành kiên cố và những hoa văn chạm trổ chi tiết đến mức khó tin, khiến Marine trố mắt kinh ngạc: ``Sao nó lại to lớn và tinh xảo đến mức này cơ chứ!?''
+
+\img{s-31m}
+
+Naomi híp mắt cười toe toét, hai tay vỗ đôm đốp: ``Đẹp quá chừng luôn! Lâu đài cát của Chloe-oneechan nhìn hệt như lâu đài công chúa trong truyện cổ tích mà mẹ hay kể cho em nghe vậy đó!''
+
+Game trầm trồ nhận xét: ``Tôi không ngờ một con cá voi lười tắm như cô lại có hoa tay nghệ thuật điêu luyện đến mức độ này đấy\dots''
+
+Kuon cũng gật gù công nhận: ``Nhìn công trình này làm anh nhớ lại hồi Thủy cung Okinawa Churaumi lần đầu tiên khởi công xây dựng đấy\dots''
+
+Toa đứng cạnh dùng đuôi quét phẳng bờ hào quanh lâu đài, ghé sát tai chó lại gần trêu chọc: ``Lâu đài thì đẹp tuyệt trần thật đấy, nhưng mà Chloe-sama, người chị dính đầy bùn cát với rong biển tanh rình kìa! Ở góc đảo đằng kia có con suối nước ngọt chảy từ khe đá ra trong vắt luôn, chị có muốn đi tắm rửa một chút cho thơm tho không ạ?''
+
+Chloe lập tức xua tay lia lịa, chu môi lè nhè từ chối: ``Poe\dots\ Đang ngồi nặn cát vui thế này mà tắm cái gì chứ Toa-chan\dots\ Mùi biển tự nhiên nó mới quyến rũ và mang đậm phong trần của một sát thủ chứ bộ\dots''
+
+Miyako đứng bên cạnh chỉ biết khẽ thở dài một cách lịch thiệp, giọng điệu mực thước nhắc nhở: ``Dù là sát thủ đại dương thì việc giữ gìn thân thể sạch sẽ vẫn là phép lịch sự tối thiểu của một quý cô đấy ạ, Sakamata-sama.''
+
+Aqua lúc này mới ngó nghiêng xung quanh rồi khẽ cất lời: ``Cơ mà mọi người này\dots''
+
+Nàng Hầu gái cùng nàng Thuyền trưởng đưa mắt dòm dẫm khắp khu vực bãi cát nơi họ đang đứng. Thế nhưng, ngoài mười người bọn họ gồm nhóm Kuon, Naomi, ba mẹ con cẩu tộc, Marine, Aqua và Chloe ra, họ tuyệt nhiên chẳng nhìn thấy bóng dáng của hai thành viên còn lại trong nhóm UMISEA đâu cả.
+
+``Em chẳng thấy Gura-chan với Ina-chan đâu hết trơn,'' Aqua bối rối nói, trong đầu bất giác hiện lên hình ảnh nàng Bạch tuộc và nàng Cá mập đang co cụm ở một xó xỉnh tăm tối nào đó dưới đáy biển sâu bên trong một quả bóng nước ma thuật.
+
+\img{s-31n}
+
+Marine cũng cảm thấy kỳ lạ, liền quay sang hỏi: ``Anh có thấy hai đứa nhóc đó trồi lên bờ không Kuon-senpai?''
+
+Kuon nhún vai bất lực: ``Chịu thôi. Từ lúc anh đưa con tàu với mọi người cập vào bờ cát này, anh cũng chẳng thấy tăm hơi hai đứa kia ở đâu cả\dots''
+
+Marine tròn mắt: ``Ể\~{}!?''
+
+Aqua gật đầu phụ họa: ``Thì chính anh ấy là người kéo chúng ta lên đây mà.''
+
+Bất thình lình, nàng cá voi sát thủ Chloe nhảy chồm ra phía trước, đập tan bầu không khí trầm tư của mọi người. Cô nàng giơ hai tay lên phía trước uốn cong như vuốt hổ, nhe răng gầm lên bằng một chất giọng the thé hệt như một chú sư tử con đang cố tỏ ra nguy hiểm: ``Bakku, bakku, bakkun\~{}!''
+
+\img{s-31o}
+
+Aqua, Marine cùng Kuon và Game đồng loạt nhíu mày, mặt nghệt ra vì khó hiểu trước hành động kỳ quặc ấy. Cả đám đồng thanh thốt lên một tiếng ``Hả!?'' rõ to.
+
+Bé út Naomi giật mình nép vội sau lưng anh trai, thò đầu ra chớp chớp mắt ngây thơ hỏi: ``Ủa Onii-chan\dots\ Chloe-oneechan nuốt chửng Ina-oneechan với Gura-oneechan vào bụng thật rồi hả anh?''
+
+Kuon vỗ vỗ đầu trấn an em gái: ``Nuốt thế quái nào được hả em, con bé đó lại giở trò diễn sâu đấy mà.''
+
+Toa đứng cạnh thì huých nhẹ vào vai Kiri cười sằng sặc: ``Haha! Nhìn mặt Chloe-sama làm trò kìa, trông chẳng khác nào con mèo con đang giơ vuốt dọa chuột cả!''
+
+Chloe đắc ý nháy mắt, cất giọng trêu đùa đầy tinh nghịch: ``Em đã nuốt chửng hai người họ vào trong bụng mất rồi\~{}\dots''
+
+Dứt lời, hai cánh tay của cô nàng liền uốn cong lại tạo thành hình một trái tim to tướng trước ngực. ``Đùa thôi\~{}''
+
+\img{s-31q}
+
+Mọi người càng thêm phần cạn lời trước trò đùa vô thưởng vô phạt ấy. Kuon toát mồ hôi hột ôm trán: ``Bà đang lải nhải cái quái gì thế hả Chloe\dots?''
+
+Game thậm chí còn gắt gỏng hơn: ``Làm ơn nghiêm túc giùm chúng tôi một cái đi cô nương.''
+
+Đáp lại vẻ mặt nghiêm nghị của họ, Chloe nghiêng đầu sang một bên, đặt một ngón tay lên khóe môi, mở to đôi mắt ngây thơ vô số tội như muốn hỏi tại sao mọi người lại căng thẳng với mình đến thế: ``Poe\~{}?''
+
+Dĩ nhiên, chẳng có lấy một ai trên bãi cát này cảm thấy hào hứng với những động tác tỏ vẻ dễ thương giả nai của cô nàng. Cả Kuon, Marine, Aqua, Game, Naomi và mẹ con cẩu tộc đều đồng loạt quay lưng, coi cô nàng như không khí rồi thong thả rảo bước đi ngang qua.
+
+Nàng Thuyền trưởng phất tay: ``Thôi, chúng ta cùng đi tìm hai đứa nhóc kia nào.''
+
+Nàng Hầu gái gật đầu: ``Đồng ý luôn.''
+
+Toa kéo tay Naomi tung tăng rảo bước: ``Đi thôi Naomi-chan, để mặc chị ấy đứng đấy múa may một mình đi!''
+
+Naomi khúc khích cười: ``Vâng ạ! Tụi mình đi tìm hai chị ấy thôi!''
+
+Game châm chọc: ``Đi tìm người còn có ích hơn là phải đứng đây nghe con cá voi không đuôi này lảm nhảm.''
+
+Kuon nhìn về phía rặng dừa phía xa: ``Anh nghĩ là hai người họ chỉ quanh quẩn ở bờ bên kia của hòn đảo thôi.''
+
+Nhìn thấy cả đoàn người thản nhiên ``bơ đẹp'' mình và rảo bước bỏ đi, nàng cá voi sát thủ lập tức hoảng loạn, cuống cuồng chạy thục mạng đuổi theo sau lưng họ: ``Poe\~{}! Đừng có bỏ rơi em một mình nữa mà! Cho em đi cùng với mọi người ơiii!''
+
+\img{s-31r}
+
+Không còn cách nào khác, họ đành phải để cô nàng lẽo đẽo bám theo sau.
+
+Dưới ánh nắng vàng rực rỡ của một ngày cuối hạ, bầu trời xanh ngắt cùng những đám mây trắng bồng bềnh trôi nhẹ trong gió biển mặn mòi. Nhóm UMISEA đã chính thức bắt đầu một chuyến hành trình mới trên bãi cát hoang sơ này, và kể từ khoảnh khắc ấy, nhóm đã đón nhận thêm một mảnh ghép thứ năm vô cùng ồn ào nhưng cũng không kém phần đáng yêu: Sakamata Chloe.
 
 %==========================================TRUYỆN PHỤ=========================================
 \omk
+
+Thực ra, họ cũng chẳng mất quá nhiều thời gian để tìm thấy hai cô gái nhánh tiếng Anh.
+
+Ngay khi cả đoàn đặt chân sang bờ biển phía bên kia của hòn đảo nhỏ, cảnh tượng đầu tiên đập vào mắt họ chính là Gura và Ina đang\dots\ đứng chống nạnh cãi nhau chí chóe, hệt như cái ngày đầu tiên mà nhóm Kuon chạm trán hai người họ ở bãi biển hoang đảo. Ngay sau lưng hai cô nàng, con quái vật Cua sấu khổng lồ lúc này đã nằm ngửa bụng đo ván trên bãi cát, hai chiếc càng buông thõng bất động.
+
+Chỉ có một điểm khác biệt duy nhất: lần này họ tranh luận với nhau một cách vô cùng ôn hòa bằng hình dáng con người, thay vì biến hình thành những quái vật biển sâu kinh dị.
+
+Gura vung vẩy hai tay tranh công: ``\eng{Rõ ràng chính tôi mới là người bơi ra đánh lạc hướng giúp Senchou đâm sầm vào nó cơ mà!}''
+
+Ina lắc đầu phản đối: ``\eng{Không đúng, chính tôi mới là người dùng xúc tu khóa chặt hai cái càng của nó lại chứ!}''
+
+Nàng Cá mập giậm chân: ``\eng{Nhưng tôi là người nghĩ ra kế hoạch tác chiến đó! Công lao lớn nhất phải thuộc về tôi chứ!}''
+
+Nàng Mục sư phồng má: ``\eng{Còn tôi là người trực tiếp ra đòn kết liễu! Tôi mới là người xứng đáng được khen ngợi nhất!}''
+
+Cứ như vậy, hai cô nàng không ai chịu nhường ai, ra sức tranh luận nảy lửa chỉ để phân định xem ai là người có công trạng lớn hơn.
+
+Toa và Naomi thấy thế liền tung tăng chạy ùa lại, cô Chó chị giơ ngón tay cái tán thưởng nhiệt liệt: ``\eng{Hai người ngầu bá cháy luôn á! Hạ gục được cả con quái thú bự chảng thế này thì ai cũng là đệ nhất dũng sĩ hết trơn á!}''
+
+Cô em út nhà Hikawa móc từ trong túi áo ra hai viên kẹo dừa dã chiến đưa cho hai cô gái: ``Naomi thưởng cho Ina-oneechan với Gura-oneechan nè! Hai chị giỏi quá trời luôn!''
+
+Kuon bước tới đặt hai bàn tay lên đầu hai cô gái nhỏ rồi nhẹ nhàng xoa đều: ``\eng{Thôi nào, thôi nào hai đứa. Cả hai đều đã chiến đấu vô cùng dũng cảm và xuất sắc rồi, được chưa nào?}''
+
+Cái xoa đầu ấm áp và cử chỉ dịu dàng bất ngờ của chàng Tổng quản lý tựa như một làn nước mát dập tắt ngay tức khắc những cái đầu đang bốc hỏa. Nàng Cá mập híp mắt cười tít lại đầy vẻ thích thú, trong khi nàng Mục sư thì hai má bỗng chốc ửng hồng vì ngượng ngùng, bẽn lẽn cúi đầu lí nhí: ``\eng{A\dots\ Anh dừng lại đi mà Kuon-senpai\dots\ Ngại chết đi được\dots}''
+
+Chứng kiến cảnh tượng Kuon cưng chiều hai cô em gái ngoại quốc, tâm trạng của hai cô nàng idol còn lại lại hoàn toàn trái ngược nhau.
+
+Marine bĩu môi hờn dỗi: ``Ể\~{}\dots\ Rõ ràng em mới là người lái tàu húc văng nó, sao chẳng thấy anh khen em lấy một câu thế hả Kuon-senpai\dots''
+
+Aqua đứng bên cạnh thì mỉm cười tủm tỉm: ``Quan trọng gì đâu Senchou. Cơ mà nhìn hai đứa nhỏ quấn quýt bên anh ấy trông đáng yêu thật đấy nhỉ\dots''
+
+Nàng Hải tặc liếc sang nghi ngờ: ``Em ngạc nhiên là chị vẫn giữ được vẻ mặt bình thản thế đấy Aku-tan.''
+
+Nàng Hầu gái đỏ mặt, ngón tay xoắn nhẹ vào lọn tóc mai, lí nhí thú nhận: ``Thì\dots\ Thực ra chị cũng muốn được anh ấy xoa đầu khen ngợi như thế một lần\dots\ Meo\~{}''
+
+Marine trố mắt: ``Chị nghĩ mình là loài mèo thật đấy à!?''
+
+Thế nhưng, chứng kiến từ đầu đến cuối cái màn kẻ thì được xoa đầu khen ngợi, người thì đòi làm nũng hờn dỗi kia, nàng cá voi sát thủ Chloe ban đầu còn chớp chớp mắt ngơ ngác, nhưng rồi như có một ngọn lửa bùng lên trong lồng ngực, cô nàng bỗng sực nhớ ra mối hận tột cùng từ sáng sớm đến giờ.
+
+Chloe nhảy chồm ra giữa vòng tròn, hai tay chống nạnh, mặt đỏ bừng bừng vì uất ức: ``\textbf{Khoan đã nào!! Rốt cuộc là cái chuyện quái quỷ gì đang diễn ra ở đây thế hả!?}''
+
+Tiếng hét the thé của cô nàng làm cả bọn giật mình quay lại. Chưa kịp để ai hoàn hồn, nàng cá voi sát thủ liền ngồi phịch xuống bãi cát, hai chân quẫy đạp đôm đốp làm bụi cát bay mù mịt, bắt đầu màn ăn vạ bù lu bù loa kinh thiên động địa: ``Mọi người có còn chút lương tâm nào không đấy!? Nãy giờ mải chạy trốn quái vật nên em chưa thèm tính sổ nhé! Rõ ràng em mới là nạn nhân chịu nhiều uất ức và đau khổ nhất ở đây cơ mà!! Sáng sớm mở mắt ra thì thấy căn biệt thự trống huếch trống hoác, con tàu UMISEA thì nhổ neo đi mất dạng từ đời nào! Em phải một thân một mình bơi thục mạng giữa biển khơi đuổi theo con tàu suốt từ sáng đến giờ, vừa đói lả vừa khát khô cả họng, người thì ướt sũng bốc mùi, lại còn suýt bị con cua sấu xơi tái làm bữa xế nữa chứ!''
+
+Cô nàng chu mỏ mếu máo, nước mắt lưng tròng, lao tới túm chặt lấy vạt áo Kuon mà giãy nảy: ``Poe\dots! Thế mà vừa thoát chết lên bờ, chẳng ai thèm hỏi han em lấy một câu, Kuon-kun thì đứng đây xoa đầu cưng chiều người khác, coi tôi như người vô hình là sao hả!? Mọi người là đồ xấu tính! Đồ tồi! Mau đền bù tổn thất tinh thần cho tôi đi! Kuon-kun, ông mau xoa đầu tôi nữa đi, rồi về đất liền ông với Senchou phải dắt tôi đi ăn một bữa thịt nướng ngập mặt để tẩm bổ, không là em nằm vạ ở đây tới sáng mai luôn cho coi!!''
+
+Cậu Tổng toát mồ hôi hột, bất đắc dĩ đưa tay lên xoa xoa mái tóc xám vẫn còn ướt sũng nước biển của cô bạn thuở nhỏ, dở khóc dở cười dỗ dành: ``Rồi rồi, tôi biết rồi mà\dots\ Khổ thân con cá voi ngốc, vất vả cho tôi quá rồi được chưa nào?''
+
+Marine thì đứng bên cạnh lúng túng gãi má chữa ngượng: ``Được rồi mà Chloe-chan, về tới nhà chị hứa sẽ bù đắp cho em một bữa hoành tráng, đừng có ăn vạ nữa mà mất hình tượng idol hết rồi kìa\dots''
+
+Toa và Naomi thấy cảnh tượng ấy liền ôm bụng cười ngặt nghẽo, trong khi Aqua thì tủm tỉm cười che miệng đầy thích thú.
+
+Bất chợt, giọng nói của trợ lý Game cùng tiếng reo hò phấn khích của Kiri vang lên từ phía con dốc thoải bên bờ cát, cắt ngang câu chuyện của cả nhóm: ``Kuon-user! Cậu mau lại đây nhìn xem này!''
+
+``Cậu chủ! Mau lên đây đi ạ! Tín hiệu định vị đã bắt được sóng đất liền rồi!''
+
+Tiếng gọi dồn dập khiến cả đoàn lập tức chú ý. Kuon dẫn đầu cùng Naomi, Marine, Aqua, Ina, Gura, Chloe và mẹ con Miyako nhanh chóng rảo bước chạy ngược lên đỉnh con dốc đất.
+
+Và rồi, khoảnh khắc vừa đặt chân lên đến đỉnh đồi, tất cả bọn họ đều đồng loạt sững sờ câm nín.
+
+Hiện ra trước mắt họ hoàn toàn không phải là một vùng biển hoang sơ hay rừng dừa rậm rạp, mà là một con đường rải nhựa phẳng lì thênh thang trải dài ngút tầm mắt. Phía bên trái là khúc quanh cụt dẫn xuống bờ cát biển, còn phía bên phải là những dải phân cách sơn vàng quen thuộc nối dài thẳng tắp về phía những tòa nhà cao tầng chọc trời thấp thoáng nơi chân trời xa xôi.
+
+Kuon vô thức tiến lại gần mép đường, đưa tay dụi mạnh hai mắt, rồi chăm chú nhìn vào những vạch sơn kẻ đường thân thương. Hai mắt cậu bỗng chốc mở to hết cỡ: ``Khoan đã\dots\ Đoạn đường này\dots''
+
+Giọng chàng Tổng quản lý bỗng run lên bần bật vì xúc động, rồi vỡ òa thành một tiếng thét tràn ngập niềm hạnh phúc tột cùng: ``\textbf{Chúng ta\dots\ Chúng ta về tới đất liền thật rồi mọi người ơiii!!}''
+
+Tiếng reo hò vang dội khắp không gian. Đây chính là tuyến đường cao tốc ven biển dẫn thẳng về trung tâm Thành phố Điện tử thuộc Akiba, cũng là đường men theo thành phố Kawachi. Hòn đảo nhỏ mà họ cập bờ thực chất chỉ là một mũi bán đảo nối liền với đất liền Nhật Bản.
+
+Cả đoàn người vỡ òa trong niềm vui sướng nghẹn ngào. Naomi ôm chầm lấy hông anh trai cười rạng rỡ, Toa nhảy cẫng lên hò reo cùng mẹ Miyako, Kiri thở phào cất máy quét vào bao da, trong khi Aqua xúc động đến mức hai hàng nước mắt hạnh phúc lăn dài trên má: ``May quá rồi\dots\ Cuối cùng cũng được về nhà rồi\dots''
+
+Miyako mỉm cười thanh thản, hai tay chắp trước tạp dề cúi đầu: ``Tạ ơn trời đất, chuyến hành trình đầy thử thách của Cậu chủ và Naomi-sama cuối cùng đã bình an vô sự.''
+
+Chloe dù vẫn còn ngơ ngác chẳng hiểu rõ ngọn ngành nhưng cũng vui vẻ vỗ tay ăn mừng lấy lệ.
+
+Ina và Gura đứng bên cạnh, mỉm cười rạng rỡ chia vui cùng những người đồng đội Nhật Bản. Sứ mệnh hộ tống những người bạn của họ cuối cùng cũng đã hoàn thành một cách trọn vẹn nhất.
+
+Nàng Cá mập vẫy tay chào tạm biệt: ``\eng{A! Mọi người về nhà cẩn thận nhé!}''
+
+Kuon mỉm cười gật đầu: ``\eng{Ừ, anh biết rồi. Cảm ơn hai đứa nhiều lắm.}''
+
+Ina nhẹ nhàng nói lời hẹn ước: ``\eng{Bọn em nhất định sẽ sớm quay lại Tokyo thăm mọi người đấy ạ!}''
+
+Game cất giọng trầm ấm: ``\eng{Được thôi, chúng tôi lúc nào cũng sẵn sàng chào đón hai cô.}''
+
+Dứt lời, hai cô gái xứ biển cả cùng nhau vẫy tay chào tạm biệt nhóm bạn, rồi tung mình lao xuống làn nước biển xanh biếc, bơi về phía đường chân trời xa xăm nơi đại dương bao la vẫy gọi.
+
+Nhìn theo bóng dáng hai người bạn nhỏ dần khuất sau những con sóng bạc đầu, Kuon nắm chặt lấy bàn tay nhỏ bé của em gái Naomi, khẽ mỉm cười quay sang nhìn những người đồng hành còn lại: ``Chúng ta cùng về nhà thôi nào. Chuyến phiêu lưu của chúng ta chính thức kết thúc rồi.''
+
+Mọi người đều đồng loạt gật đầu đồng ý. Dù Marine và Aqua có đôi chút tiếc nuối khi những ngày tháng lênh đênh tự do trên biển khơi đã khép lại, nhưng trong thâm tâm, họ đều tin chắc rằng nhóm UMISEA sẽ còn tiếp tục đồng hành bên nhau trong muôn vàn chuyến phiêu lưu rực rỡ khác phía trước. Và giờ đây, họ đã có thêm một thành viên mới đầy thú vị là Chloe cùng kề vai sát cánh.
+
+Chỉ riêng Kuon và trợ lý Game là đồng lòng thở phào nhẹ nhõm, tự nhủ trong lòng rằng: ``Đây chắc chắn sẽ là lần cuối cùng trong đời chúng ta đi du lịch bằng tàu biển\dots''
+
+Một mùa hè năm 2022 đầy ắp những biến động, những tiếng cười, những giọt nước mắt và những kỷ niệm vô giá cuối cùng đã chính thức khép lại những trang viết huy hoàng nhất.
+
+Và những câu chuyện hỗn loạn, hấp dẫn nào đang chờ đón Hikawa Kuon cùng đại gia đình \hll\ trong mùa thu sắp tới?
+
+Chúng ta hãy cùng nhau đón chờ ở những hành trình kế tiếp\dots
 
 \end{document}

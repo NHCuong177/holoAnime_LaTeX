@@ -6,6 +6,20 @@ Phiên bản **LaTeX Edition** thay thế cho các bản thảo Word cũ trướ
 
 ---
 
+> [!IMPORTANT]
+> ### ⚖️ Tuyên bố bản quyền & Miễn trừ trách nhiệm (Legal Disclaimer)
+> 
+> **English (Official Fair-Use Notice):**  
+> This project, **"holoAnime: The Hikawa's Adventure - The Novelization"**, is an unofficial, non-profit, fan-created derivative novelization. It is produced strictly for non-commercial, personal, and fan-entertainment purposes in accordance with the Derivative Works Guidelines of the respective copyright holders:
+> * **Third-Party Intellectual Properties:** All characters, lore, world settings, and official animations from *holo no Graffiti* (*HoloGra*), *stars\*collection*, *UMISEA*, *hololive ERROR*, and related franchises belong to **COVER Corporation / hololive production**. All characters, names, and assets associated with *NIJISANJI* belong to **ANYCOLOR Inc.** Characters and properties from *.LIVE* belong to **AppLand, Inc.** The character "Game", dialogues, and elements adapted from *There Is No Game: Wrong Dimension* belong to **Draw Me A Pixel**. All other third-party trademarks belong to their respective owners.
+> * **Original Content (OC):** All original characters created by the author — specifically the **Hikawa family** along with Kuon's original classmates and friends — as well as original adapted fan-fiction prose, are the creative property of the author.
+> * **Non-Commercial Policy:** This work is entirely unofficial and is not endorsed, sponsored, affiliated with, or authorized by COVER Corporation, ANYCOLOR Inc., AppLand, Inc., Draw Me A Pixel, or any of their affiliates. No monetary profit or commercial revenue is generated from this repository. Any copyrighted material will be promptly modified or removed upon request by the respective rights holders.
+> 
+> **Tiếng Việt:**  
+> Dự án tiểu thuyết hóa này là tác phẩm phái sinh không chính thức do người hâm mộ sáng tác (Fan-made Derivative Work), được thực hiện hoàn toàn phi thương mại và phục vụ mục đích giải trí cho cộng đồng theo đúng hướng dẫn về tác phẩm phái sinh của các đơn vị sở hữu bản quyền (**COVER Corporation**, **ANYCOLOR Inc.**, **AppLand, Inc.** và **Draw Me A Pixel**). Tác giả chỉ sở hữu bản quyền đối với các nhân vật nguyên tác (Original Characters - OC) gồm **Gia đình Hikawa** cùng các nhân vật bạn học gốc của Kuon. Dự án hoàn toàn miễn phí, không tạo ra bất kỳ doanh thu nào và cam kết tuân thủ mọi yêu cầu chỉnh sửa/gỡ bỏ từ các đơn vị giữ bản quyền.
+
+---
+
 ## 1. Cấu trúc các bộ sách
 
 Toàn bộ các tác phẩm trong dự án được quy hoạch thành **ba phân khu chính**:

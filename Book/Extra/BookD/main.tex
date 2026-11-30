@@ -114,7 +114,7 @@
 
 % Đặt font chính và font tiếng Nhật
 \setmainfont{Times New Roman}
-\setmainjfont{FOT-Skip Std B}
+\setmainjfont[Path=../../../../Fontface/]{FOT-Skip Std B.otf}
 \setmathfont
 [    Extension = .otf,
      BoldFont = XITSMath-Bold,
@@ -343,20 +343,20 @@
 \vspace*{\fill}
 \noindent
 \begin{minipage}[c][0.25\textheight][b]{\textwidth}
-  \centering
-  \includegraphics[width=15cm]{../../../Logo/roundexb.png}
-  \vspace{30pt} % Khoảng cách từ logo xuống tâm trang
+    \centering
+    \includegraphics[width=15cm]{../../../Logo/roundexb.png}
+    \vspace{30pt} % Khoảng cách từ logo xuống tâm trang
 \end{minipage}\par
 \nointerlineskip
 \noindent
 \begin{minipage}[c][0.25\textheight][t]{\textwidth}
-  \vspace{30pt} % Khoảng cách từ tâm trang xuống phần chữ
-  \centering
-  {\huge \color{vol}{{\frank volume \hbrk DORMITORY}}} \vspace{15pt}
+    \vspace{30pt} % Khoảng cách từ tâm trang xuống phần chữ
+    \centering
+    {\huge \color{vol}{{\frank volume \hbrk DORMITORY}}} \vspace{15pt}
 
-  {\fontsize{50pt}{50pt}\selectfont \color{vol}{\vnmdisp (KÝ TÚC XÁ NHÀ HIKAWA)}}\vspace{15pt}
+    {\fontsize{50pt}{50pt}\selectfont \color{vol}{\vnmdisp (KÝ TÚC XÁ NHÀ HIKAWA)}}\vspace{15pt}
 
-  % {\Large \color{vol}{\vnmsans (Mùa đông năm 2020 - 2021)}}
+    % {\Large \color{vol}{\vnmsans (Mùa đông năm 2020 - 2021)}}
 \end{minipage}
 \vspace*{\fill}
 
@@ -364,8 +364,8 @@
 \renewcommand{\contentsname}
 {\centering\vnmsans\Large\textcolor{vol}{Mục lục}}
 {
-  \hypersetup{linkcolor=black}
-  \tableofcontents
+    \hypersetup{linkcolor=black}
+    \tableofcontents
 }
 %========================================LỜI NÓI ĐẦU==========================================
 \newpage
@@ -644,6 +644,12 @@
 \addcontentsline{toc}{section}{{\flaregothic{HISTOIRE 45 \cafeteria | D-45}} - Chuyện thường ngày của ba mẹ con}
 \vspace{-30pt}
 \subfile{Episode/D-45}
+
+\newpage
+\section*{\phantomsection\label{epd.46}}
+\addcontentsline{toc}{section}{{\flaregothic{HISTOIRE 46 \cafeteria | D-46}} - Cậu chủ gặp nguy hiểm}
+\vspace{-30pt}
+\subfile{Episode/D-46}
 
 %===========================================LỜI KẾT===========================================
 % \newpage

@@ -7,10 +7,10 @@
 \usepackage{gradient-text}
 \usepackage{pdfrender}
 
-\definecolor{vol}{HTML}{F85320}
-\definecolor{eptype}{HTML}{CF1A07}      
-\definecolor{epnum}{HTML}{BA3106}       
-\definecolor{epattr}{HTML}{FB8F6D}
+\definecolor{vol}{HTML}{0fd2d8}
+\definecolor{eptype}{HTML}{2CEBF0}      
+\definecolor{epnum}{HTML}{0CA8AC}       
+\definecolor{epattr}{HTML}{73f2f5}
 
 \definecolor{song}{HTML}{7030a0}
 \definecolor{ai}{RGB}{91,155,213}
@@ -112,7 +112,7 @@
 
 % Đặt font chính và font tiếng Nhật
 \setmainfont{Times New Roman}
-\setmainjfont{FOT-Skip Std B}
+\setmainjfont[Path=../../../../Fontface/]{FOT-Skip Std B.otf}
 \setmathfont
 [    Extension = .otf,
      BoldFont = XITSMath-Bold,
@@ -363,20 +363,20 @@
 \vspace*{\fill}
 \noindent
 \begin{minipage}[c][0.25\textheight][b]{\textwidth}
-  \centering
-  \includegraphics[width=15cm]{../../../Logo/roundboys.png}
-  \vspace{30pt} % Khoảng cách từ logo xuống tâm trang
+    \centering
+    \includegraphics[width=15cm]{../../../Logo/roundboys.png}
+    \vspace{30pt} % Khoảng cách từ logo xuống tâm trang
 \end{minipage}\par
 \nointerlineskip
 \noindent
 \begin{minipage}[c][0.25\textheight][t]{\textwidth}
-  \vspace{30pt} % Khoảng cách từ tâm trang xuống phần chữ
-  \centering
-  {\huge \outlinetext[1]{vol}{white}{\frank volume \hbrk FOUR}} \vspace{15pt}
+    \vspace{30pt} % Khoảng cách từ tâm trang xuống phần chữ
+    \centering
+    {\huge \outlinetext[1]{vol}{white}{\frank volume \hbrk FOUR}} \vspace{15pt}
 
-  {\fontsize{50pt}{50pt}\selectfont \color{vol}{\vnmdisp (KHÓA LẦY LỘI CAO CẤP)}}\vspace{15pt}
+    {\fontsize{50pt}{50pt}\selectfont \color{vol}{\vnmdisp (KHÓA LẦY LỘI CAO CẤP)}}\vspace{15pt}
 
-  % {\Large \outlinetext[1]{vol}{white}{\vnmsans (Mùa đông năm 2021-2022)}}
+    % {\Large \outlinetext[1]{vol}{white}{\vnmsans (Mùa đông năm 2021-2022)}}
 \end{minipage}
 \vspace*{\fill}
 
@@ -384,8 +384,8 @@
 \renewcommand{\contentsname}
 {\centering\vnmsans\Large\textcolor{vol}{Mục lục}}
 {
-  \hypersetup{linkcolor=black}
-  \tableofcontents
+    \hypersetup{linkcolor=black}
+    \tableofcontents
 }
 %========================================LỜI NÓI ĐẦU==========================================
 \newpage
@@ -396,11 +396,11 @@
 \subfile{intro}
 
 %=======================================DANH SÁCH TẬP========================================
-% \newpage
-% \section*{\phantomsection\label{epM4.1}} 
-% \addcontentsline{toc}{section}{{\humanist{FOLGE 31 \cafeteria | M4-1}} - ??} 
-% \vspace{-30pt}
-% \subfile{Episode/M4-01}
+\newpage
+\section*{\phantomsection\label{epM4.1}}
+\addcontentsline{toc}{section}{{\humanist{FOLGE 31 \cafeteria | M4-1}} - Mùa hè sắp qua}
+\vspace{-30pt}
+\subfile{Episode/M4-01}
 
 % \newpage
 % \section*{\phantomsection\label{epM4.2}} 
@@ -413,6 +413,18 @@
 % \addcontentsline{toc}{section}{{\humanist{FOLGE 33 \cafeteria | M4-3}} - ??} 
 % \vspace{-30pt}
 % \subfile{Episode/M4-03}
+
+% \newpage
+% \section*{\phantomsection\label{ep11.1}} 
+% \addcontentsline{toc}{section}{{\humanist{BESONDERES III \cafeteria | S-M3}} - Đại náo tại PSO2 New Genesis (Mặt B} 
+% \vspace{-30pt}
+% \subfile{Episode/S-M3}
+
+% \newpage
+% \section*{\phantomsection\label{ep11.1}} 
+% \addcontentsline{toc}{section}{{\humanist{FOLGE ??/BESONDERES IV \cafeteria | S-M4}} - ??} 
+% \vspace{-30pt}
+% \subfile{Episode/S-M4}
 
 % \newpage
 % \section*{\phantomsection\label{epM4.4}} 
@@ -456,11 +468,6 @@
 % \vspace{-30pt}
 % \subfile{Episode/M4-10}
 
-% \newpage
-% \section*{\phantomsection\label{ep11.1}} 
-% \addcontentsline{toc}{section}{{\humanist{FOLGE ??/BESONDERES XXV \cafeteria | S-M?}} - ??} 
-% \vspace{-30pt}
-% \subfile{Episode/motif2}
 %===========================================LỜI KẾT===========================================
 \newpage
 \section*{\phantomsection\label{end}}
