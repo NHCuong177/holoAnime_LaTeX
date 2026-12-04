@@ -13,6 +13,7 @@ Book/Extra/BookX/
 toc.md 
 *.ltjruby
 *.pdf
+__pycache__
 
 */*/*/Image
 */*/*.pdf
