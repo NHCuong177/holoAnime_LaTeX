@@ -1,0 +1,1827 @@
+{
+  "characters": [
+    {
+      "id": "kuon",
+      "debut_name": "Hikawa Kuon",
+      "group": 0,
+      "default_icon": "kuon2",
+      "phase1_icon": "kuon1",
+      "known_icons": [
+        "kuon1",
+        "kuon2",
+        "kuon3"
+      ],
+      "pov_patterns": [
+        "Hikawa\\s+Kuon",
+        "\\bKuon\\b"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?Kuon(?:-(?:user|kun|san|sama|nii|paisen|senpai|chan))?\\b"
+      ]
+    },
+    {
+      "id": "ryuuhou",
+      "debut_name": "Hikawa Ryuuhou",
+      "group": 0,
+      "default_icon": "ryuuhou2",
+      "phase1_icon": "ryuuhou1",
+      "known_icons": [
+        "ryuuhou1",
+        "ryuuhou2",
+        "ryuuhou3"
+      ],
+      "pov_patterns": [
+        "Hikawa\\s+(?:Musada\\s+)?Ryuuhou",
+        "\\bRyuuhou\\b"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?(?:Musada\\s+)?Ryuuhou(?:-(?:san|sama|chan|nee|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "kaiho",
+      "debut_name": "Hikawa Kaigou",
+      "group": 0,
+      "default_icon": "kaiho2",
+      "phase1_icon": "kaiho1",
+      "known_icons": [
+        "kaiho1",
+        "kaiho2",
+        "kaiho3"
+      ],
+      "pov_patterns": [
+        "Hikawa\\s+(?:Kaiho|Kaigou)",
+        "\\b(?:Kaiho|Kaigou)\\b"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?(?:Kaiho|Kaigou)(?:-(?:san|sama|chan|paisen|senpai|nee|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "suzuno",
+      "debut_name": "Hikawa Suzuno",
+      "group": 0,
+      "default_icon": "suzuno2",
+      "phase1_icon": "suzuno1",
+      "known_icons": [
+        "suzuno1",
+        "suzuno2",
+        "suzuno3"
+      ],
+      "pov_patterns": [
+        "Hikawa\\s+(?:Tsuko\\s+)?Suzuno",
+        "\\bSuzuno\\b"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?(?:Tsuko\\s+)?Suzuno(?:-(?:san|sama|chan|nee|oneechan))?\\b",
+        "\\bSuzu(?:-chan)?\\b"
+      ]
+    },
+    {
+      "id": "naomi",
+      "debut_name": "Hikawa Naomi",
+      "group": 0,
+      "default_icon": "naomi2",
+      "phase1_icon": "naomi1",
+      "known_icons": [
+        "naomi1",
+        "naomi2",
+        "naomi3",
+        "naomi4"
+      ],
+      "pov_patterns": [
+        "Hikawa\\s+Naomi",
+        "\\bNaomi\\b"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?Naomi(?:-(?:user|san|sama|chan|tan|oneechan))?\\b",
+        "\\bNao-(?:tan|chan)\\b"
+      ]
+    },
+    {
+      "id": "game",
+      "debut_name": "Game",
+      "group": 0,
+      "default_icon": "game",
+      "known_icons": [
+        "game"
+      ],
+      "pov_patterns": [
+        "\\bGame\\b"
+      ],
+      "patterns": [
+        "\\bGame\\b"
+      ]
+    },
+    {
+      "id": "miyako",
+      "debut_name": "Miyako/Hikawa Mizuha",
+      "sub_order": 0,
+      "group": 0,
+      "default_icon": "miyako",
+      "known_icons": [
+        "miyako"
+      ],
+      "pov_patterns": [
+        "\\bMiyako\\b"
+      ],
+      "patterns": [
+        "\\bMiyako(?:-(?:san|sama|chan|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "mizuha",
+      "debut_name": "Miyako/Hikawa Mizuha",
+      "sub_order": 1,
+      "group": 0,
+      "default_icon": "mizuha",
+      "known_icons": [
+        "mizuha"
+      ],
+      "pov_patterns": [
+        "(?:Hikawa\\s+)?Mizuha"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?Mizuha(?:-(?:san|sama|chan|nee|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "toa",
+      "debut_name": "Toa/Hikawa Tomoka",
+      "sub_order": 0,
+      "group": 0,
+      "default_icon": "toa",
+      "known_icons": [
+        "toa"
+      ],
+      "pov_patterns": [
+        "\\bToa\\b"
+      ],
+      "patterns": [
+        "\\bToa(?:-(?:chan|san|sama|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "tomoka",
+      "debut_name": "Toa/Hikawa Tomoka",
+      "sub_order": 1,
+      "group": 0,
+      "default_icon": "tomoka",
+      "known_icons": [
+        "tomoka"
+      ],
+      "pov_patterns": [
+        "(?:Hikawa\\s+)?Tomoka"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?Tomoka(?:-(?:chan|san|sama|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "kiri",
+      "debut_name": "Kiri/Hikawa Kiyomi",
+      "sub_order": 0,
+      "group": 0,
+      "default_icon": "kiri",
+      "known_icons": [
+        "kiri"
+      ],
+      "pov_patterns": [
+        "\\bKiri\\b"
+      ],
+      "patterns": [
+        "\\bKiri(?:-(?:chan|san|sama|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "kiyomi",
+      "debut_name": "Kiri/Hikawa Kiyomi",
+      "sub_order": 1,
+      "group": 0,
+      "default_icon": "kiyomi",
+      "known_icons": [
+        "kiyomi"
+      ],
+      "pov_patterns": [
+        "(?:Hikawa\\s+)?Kiyomi"
+      ],
+      "patterns": [
+        "\\b(?:Hikawa\\s+)?Kiyomi(?:-(?:chan|san|sama|oneechan))?\\b"
+      ]
+    },
+    {
+      "id": "achan",
+      "debut_name": "Yuujin A",
+      "group": 1,
+      "default_icon": "achan",
+      "known_icons": [
+        "achan"
+      ],
+      "patterns": [
+        "\\b(?:Yuujin\\s+A|A-chan|A-san|E-chan)\\b"
+      ]
+    },
+    {
+      "id": "nodoka",
+      "debut_name": "Harasaki Nodoka",
+      "group": 1,
+      "default_icon": "nodoka",
+      "known_icons": [
+        "nodoka"
+      ],
+      "patterns": [
+        "\\b(?:Harusaki\\s+|Harasaki\\s+)?Nodoka(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "sora",
+      "debut_name": "Tokino Sora",
+      "group": 1,
+      "default_icon": "sora1",
+      "known_icons": [
+        "sora1",
+        "sora2",
+        "sora_error"
+      ],
+      "patterns": [
+        "\\b(?:Tokino\\s+)?Sora(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "roboco",
+      "debut_name": "Roboco-san",
+      "group": 1,
+      "default_icon": "roboco2",
+      "phase1_icon": "roboco1",
+      "known_icons": [
+        "roboco1",
+        "roboco2"
+      ],
+      "patterns": [
+        "\\bRoboco(?:-(?:san|chan|sama|senpai|ngố))?\\b"
+      ]
+    },
+    {
+      "id": "suisei",
+      "debut_name": "Hoshimachi Suisei",
+      "group": 1,
+      "default_icon": "suisei",
+      "known_icons": [
+        "suisei",
+        "suisei_old",
+        "suisei_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Hoshimachi\\s+)?Suisei(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bSui-chan\\b"
+      ]
+    },
+    {
+      "id": "miko",
+      "debut_name": "Sakura Miko",
+      "group": 1,
+      "default_icon": "miko2",
+      "phase1_icon": "miko1",
+      "known_icons": [
+        "miko1",
+        "miko2",
+        "miko2_old",
+        "miko2_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Sakura\\s+)?Miko(?:-(?:chan|san|sama|chi|paisen|senpai))?\\b",
+        "\\bMikochi\\b"
+      ]
+    },
+    {
+      "id": "azki",
+      "debut_name": "AZKi",
+      "group": 1,
+      "default_icon": "azki1",
+      "known_icons": [
+        "azki1",
+        "azki2"
+      ],
+      "patterns": [
+        "\\bAZKi(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "mel",
+      "debut_name": "Yozora Mel",
+      "group": 1,
+      "default_icon": "mel",
+      "known_icons": [
+        "mel"
+      ],
+      "patterns": [
+        "\\b(?:Yozora\\s+)?Mel(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "aki",
+      "debut_name": "Aki Rosenthal",
+      "group": 1,
+      "default_icon": "aki",
+      "known_icons": [
+        "aki",
+        "aki_old",
+        "aki_oldmodel"
+      ],
+      "patterns": [
+        "\\bAki(?:\\s+Rosenthal|-(?:chan|san|sama|senpai|rose))?\\b",
+        "\\bAkirose\\b"
+      ]
+    },
+    {
+      "id": "fubuki",
+      "debut_name": "Shirakami Fubuki",
+      "group": 1,
+      "default_icon": "fubuki",
+      "known_icons": [
+        "fubuki"
+      ],
+      "patterns": [
+        "\\b(?:Shirakami\\s+)?Fubuki(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bFubu-chan\\b"
+      ]
+    },
+    {
+      "id": "matsuri",
+      "debut_name": "Natsuiro Matsuri",
+      "group": 1,
+      "default_icon": "matsuri",
+      "known_icons": [
+        "matsuri",
+        "matsuri_old",
+        "matsuri_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Natsuiro\\s+)?Matsuri(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "haato",
+      "debut_name": "Akai Haato",
+      "group": 1,
+      "default_icon": "haato",
+      "known_icons": [
+        "haato",
+        "haato_altverz",
+        "haato_old",
+        "haato_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Akai\\s+)?Haato(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bHaachama(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "aqua",
+      "debut_name": "Minato Aqua",
+      "group": 1,
+      "default_icon": "aqua",
+      "known_icons": [
+        "aqua"
+      ],
+      "patterns": [
+        "\\b(?:Minato\\s+)?Aqua(?:-(?:chan|san|sama|senpai|tan))?\\b",
+        "\\bAkutan\\b"
+      ]
+    },
+    {
+      "id": "shion",
+      "debut_name": "Murasaki Shion",
+      "group": 1,
+      "default_icon": "shion",
+      "known_icons": [
+        "shion",
+        "shion_error"
+      ],
+      "patterns": [
+        "\\b(?:Murasaki\\s+)?Shion(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "ayame",
+      "debut_name": "Nakiri Ayame",
+      "group": 1,
+      "default_icon": "ayame",
+      "known_icons": [
+        "ayame"
+      ],
+      "patterns": [
+        "\\b(?:Nakiri\\s+)?Ayame(?:-(?:chan|san|sama|senpai|ojou))?\\b",
+        "\\bOjou\\b"
+      ]
+    },
+    {
+      "id": "choco",
+      "debut_name": "Yuzuki Choco",
+      "group": 1,
+      "default_icon": "choco",
+      "known_icons": [
+        "choco",
+        "choco_old",
+        "choco_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Yuzuki\\s+)?Choco(?:-(?:sensei|chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "subaru",
+      "debut_name": "Oozora Subaru",
+      "group": 1,
+      "default_icon": "subaru",
+      "known_icons": [
+        "subaru",
+        "subaru_old",
+        "subaru_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Oozora\\s+)?Subaru(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bShuba\\b"
+      ]
+    },
+    {
+      "id": "mio",
+      "debut_name": "Ookami Mio",
+      "group": 1,
+      "default_icon": "mio",
+      "known_icons": [
+        "mio",
+        "mio_costume1",
+        "mio_old",
+        "mio_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Ookami\\s+)?Mio(?:-(?:chan|san|sama|sha|senpai|mama))?\\b",
+        "\\bMiosha\\b"
+      ]
+    },
+    {
+      "id": "okayu",
+      "debut_name": "Nekomata Okayu",
+      "group": 1,
+      "default_icon": "okayu",
+      "known_icons": [
+        "okayu",
+        "okayu_old",
+        "okayu_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Nekomata\\s+)?Okayu(?:-(?:chan|san|sama|senpai|n))?\\b"
+      ]
+    },
+    {
+      "id": "korone",
+      "debut_name": "Inugami Korone",
+      "group": 1,
+      "default_icon": "korone",
+      "known_icons": [
+        "korone"
+      ],
+      "patterns": [
+        "\\b(?:Inugami\\s+)?Korone(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bKoro-san\\b"
+      ]
+    },
+    {
+      "id": "pekora",
+      "debut_name": "Usada Pekora",
+      "group": 1,
+      "default_icon": "pekora",
+      "known_icons": [
+        "pekora",
+        "pekora_old",
+        "pekora_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Usada\\s+)?Pekora(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bPeko-chan\\b"
+      ]
+    },
+    {
+      "id": "rushia",
+      "debut_name": "Uruha Rushia",
+      "group": 1,
+      "default_icon": "rushia",
+      "known_icons": [
+        "rushia"
+      ],
+      "patterns": [
+        "\\b(?:Uruha\\s+)?Rushia(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "flare",
+      "debut_name": "Shiranui Flare",
+      "group": 1,
+      "default_icon": "flare1",
+      "known_icons": [
+        "flare1",
+        "flare2"
+      ],
+      "patterns": [
+        "\\b(?:Shiranui\\s+)?Flare(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bFu-tan\\b"
+      ]
+    },
+    {
+      "id": "noel",
+      "debut_name": "Shirogane Noel",
+      "group": 1,
+      "default_icon": "noel",
+      "known_icons": [
+        "noel",
+        "noel_old",
+        "noel_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Shirogane\\s+)?Noel(?:-(?:chan|san|sama|senpai|danchou))?\\b"
+      ]
+    },
+    {
+      "id": "marine",
+      "debut_name": "Houshou Marine",
+      "group": 1,
+      "default_icon": "marine",
+      "known_icons": [
+        "marine"
+      ],
+      "patterns": [
+        "\\b(?:Houshou\\s+)?Marine(?:-(?:chan|san|sama|senchou|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "kanata",
+      "debut_name": "Amane Kanata",
+      "group": 1,
+      "default_icon": "kanata",
+      "known_icons": [
+        "kanata"
+      ],
+      "patterns": [
+        "\\b(?:Amane\\s+)?Kanata(?:-(?:chan|san|sama|senpai|n|so))?\\b",
+        "\\bKanatan\\b"
+      ]
+    },
+    {
+      "id": "coco",
+      "debut_name": "Kiryu Coco",
+      "group": 1,
+      "default_icon": "coco",
+      "known_icons": [
+        "coco"
+      ],
+      "patterns": [
+        "\\b(?:Kiryu\\s+)?Coco(?:-(?:chan|san|sama|kaichou|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "watame",
+      "debut_name": "Tsunomaki Watame",
+      "group": 1,
+      "default_icon": "watame",
+      "known_icons": [
+        "watame",
+        "watame_old",
+        "watame_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Tsunomaki\\s+)?Watame(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "towa",
+      "debut_name": "Tokoyami Towa",
+      "group": 1,
+      "default_icon": "towa",
+      "known_icons": [
+        "towa",
+        "towa_old",
+        "towa_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Tokoyami\\s+)?Towa(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "luna",
+      "debut_name": "Himemori Luna",
+      "group": 1,
+      "default_icon": "luna",
+      "known_icons": [
+        "luna",
+        "luna_old",
+        "luna_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Himemori\\s+)?Luna(?:-(?:chan|san|sama|tan|hime|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "risu",
+      "debut_name": "Ayunda Risu",
+      "group": 1,
+      "default_icon": "risu",
+      "known_icons": [
+        "risu",
+        "risu_old",
+        "risu_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Ayunda\\s+)?Risu(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "moona",
+      "debut_name": "Moona Hoshinova",
+      "group": 1,
+      "default_icon": "moona",
+      "known_icons": [
+        "moona"
+      ],
+      "patterns": [
+        "\\bMoona(?:\\s+Hoshinova|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "iofi",
+      "debut_name": "Airani Iofifteen",
+      "group": 1,
+      "default_icon": "iofi",
+      "known_icons": [
+        "iofi"
+      ],
+      "patterns": [
+        "\\b(?:Airani\\s+Iofifteen|Iofifteen|Iofi(?:-(?:chan|san|sama|senpai))?)\\b"
+      ]
+    },
+    {
+      "id": "lamy",
+      "debut_name": "Yukihana Lamy",
+      "group": 1,
+      "default_icon": "lamy",
+      "known_icons": [
+        "lamy",
+        "lamy_old",
+        "lamy_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Yukihana\\s+)?Lamy(?:-(?:chan|san|sama|senpai|mama))?\\b"
+      ]
+    },
+    {
+      "id": "nene",
+      "debut_name": "Momosuzu Nene",
+      "group": 1,
+      "default_icon": "nene",
+      "known_icons": [
+        "nene",
+        "nene_old",
+        "nene_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Momosuzu\\s+)?Nene(?:-(?:chan|san|sama|chi|senpai))?\\b",
+        "\\bNenechi\\b"
+      ]
+    },
+    {
+      "id": "botan",
+      "debut_name": "Shishiron Botan",
+      "group": 1,
+      "default_icon": "botan",
+      "known_icons": [
+        "botan"
+      ],
+      "patterns": [
+        "\\b(?:Shishiron\\s+)?Botan(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bShishiron\\b"
+      ]
+    },
+    {
+      "id": "aloe",
+      "debut_name": "Mano Aloe",
+      "group": 1,
+      "default_icon": "aloe",
+      "known_icons": [
+        "aloe"
+      ],
+      "patterns": [
+        "\\b(?:Mano\\s+)?Aloe(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "polka",
+      "debut_name": "Omaru Polka",
+      "group": 1,
+      "default_icon": "polka",
+      "known_icons": [
+        "polka",
+        "polka_old",
+        "polka_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Omaru\\s+)?Polka(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bPol-pol\\b"
+      ]
+    },
+    {
+      "id": "calli",
+      "debut_name": "Mori Calliope",
+      "group": 1,
+      "default_icon": "calli",
+      "known_icons": [
+        "calli"
+      ],
+      "patterns": [
+        "\\b(?:Mori\\s+)?Calliope(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bCalli(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "kiara",
+      "debut_name": "Takanashi Kiara",
+      "group": 1,
+      "default_icon": "kiara",
+      "known_icons": [
+        "kiara"
+      ],
+      "patterns": [
+        "\\b(?:Takanashi\\s+)?Kiara(?:-(?:chan|san|sama|senpai|tenchou))?\\b"
+      ]
+    },
+    {
+      "id": "ina",
+      "debut_name": "Ninomae Ina'nis",
+      "group": 1,
+      "default_icon": "ina",
+      "known_icons": [
+        "ina"
+      ],
+      "patterns": [
+        "\\b(?:Ninomae\\s+)?Ina(?:'nis|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "gura",
+      "debut_name": "Gawr Gura",
+      "group": 1,
+      "default_icon": "gura",
+      "known_icons": [
+        "gura",
+        "gura_png"
+      ],
+      "patterns": [
+        "\\b(?:Gawr\\s+)?Gura(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "amelia",
+      "debut_name": "Watson Amelia",
+      "group": 1,
+      "default_icon": "amelia",
+      "known_icons": [
+        "amelia"
+      ],
+      "patterns": [
+        "\\b(?:Watson\\s+)?Amelia(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bAme(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "ollie",
+      "debut_name": "Kureiji Ollie",
+      "group": 1,
+      "default_icon": "ollie",
+      "known_icons": [
+        "ollie"
+      ],
+      "patterns": [
+        "\\b(?:Kureiji\\s+)?Ollie(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "anya",
+      "debut_name": "Anya Melfissa",
+      "group": 1,
+      "default_icon": "anya",
+      "known_icons": [
+        "anya"
+      ],
+      "patterns": [
+        "\\bAnya(?:\\s+Melfissa|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "reine",
+      "debut_name": "Pavolia Reine",
+      "group": 1,
+      "default_icon": "reine",
+      "known_icons": [
+        "reine"
+      ],
+      "patterns": [
+        "\\b(?:Pavolia\\s+)?Reine(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "irys",
+      "debut_name": "IRyS",
+      "group": 1,
+      "default_icon": "irys",
+      "known_icons": [
+        "irys"
+      ],
+      "patterns": [
+        "\\bIRyS(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "fauna",
+      "debut_name": "Ceres Fauna",
+      "group": 1,
+      "default_icon": "fauna",
+      "known_icons": [
+        "fauna"
+      ],
+      "patterns": [
+        "\\b(?:Ceres\\s+)?Fauna(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "kronii",
+      "debut_name": "Ouro Kronii",
+      "group": 1,
+      "default_icon": "kronii",
+      "known_icons": [
+        "kronii"
+      ],
+      "patterns": [
+        "\\b(?:Ouro\\s+)?Kronii(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "mumei",
+      "debut_name": "Nanashi Mumei",
+      "group": 1,
+      "default_icon": "mumei",
+      "known_icons": [
+        "mumei"
+      ],
+      "patterns": [
+        "\\b(?:Nanashi\\s+)?Mumei(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "baelz",
+      "debut_name": "Hakos Baelz",
+      "group": 1,
+      "default_icon": "baelz",
+      "known_icons": [
+        "baelz"
+      ],
+      "patterns": [
+        "\\b(?:Hakos\\s+)?Baelz(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bBae(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "sana",
+      "debut_name": "Tsukumo Sana",
+      "fallback_order": [
+        1,
+        47.5
+      ],
+      "group": 1,
+      "default_icon": "sana",
+      "known_icons": [
+        "sana"
+      ],
+      "patterns": [
+        "\\b(?:Tsukumo\\s+)?Sana(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "laplus",
+      "debut_name": "La+ Darknesss",
+      "group": 1,
+      "default_icon": "laplus",
+      "known_icons": [
+        "laplus",
+        "laplus_old",
+        "laplus_oldmodel"
+      ],
+      "patterns": [
+        "(?:\\bLa\\+(?:\\s+Darknesss)?|\\bLaplus(?:\\s+Darknesss)?|\\bDarknesss)(?:-(?:chan|san|sama))?"
+      ]
+    },
+    {
+      "id": "lui",
+      "debut_name": "Takane Lui",
+      "group": 1,
+      "default_icon": "lui",
+      "known_icons": [
+        "lui",
+        "lui_old",
+        "lui_oldmodel"
+      ],
+      "patterns": [
+        "\\b(?:Takane\\s+)?Lui(?:-(?:nee|san|chan|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "koyori",
+      "debut_name": "Hakui Koyori",
+      "group": 1,
+      "default_icon": "koyori",
+      "known_icons": [
+        "koyori"
+      ],
+      "patterns": [
+        "\\b(?:Hakui\\s+)?Koyori(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bKoyo(?:-(?:chan|san))?\\b"
+      ]
+    },
+    {
+      "id": "chloe",
+      "debut_name": "Sakamata Chloe",
+      "group": 1,
+      "default_icon": "chloe",
+      "known_icons": [
+        "chloe"
+      ],
+      "patterns": [
+        "\\b(?:Sakamata\\s+)?Chloe(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bSakamata(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "iroha",
+      "debut_name": "Kazama Iroha",
+      "group": 1,
+      "default_icon": "iroha",
+      "known_icons": [
+        "iroha"
+      ],
+      "patterns": [
+        "\\b(?:Kazama\\s+)?Iroha(?:-(?:chan|san|sama|dono|senpai))?\\b",
+        "\\bGozaru\\b"
+      ]
+    },
+    {
+      "id": "zeta",
+      "debut_name": "Vestia Zeta",
+      "group": 1,
+      "default_icon": "zeta",
+      "known_icons": [
+        "zeta"
+      ],
+      "patterns": [
+        "\\b(?:Vestia\\s+)?Zeta(?:-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "kaela",
+      "debut_name": "Kaela Kovalskia",
+      "group": 1,
+      "default_icon": "kaela1",
+      "known_icons": [
+        "kaela1",
+        "kaela2"
+      ],
+      "patterns": [
+        "\\bKaela(?:\\s+Kovalskia|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "kobo",
+      "debut_name": "Kobo Kanaeru",
+      "group": 1,
+      "default_icon": "kobo",
+      "known_icons": [
+        "kobo"
+      ],
+      "patterns": [
+        "\\bKobo(?:\\s+Kanaeru|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "shiori",
+      "debut_name": "Shiori Novella",
+      "group": 1,
+      "default_icon": "shiori",
+      "known_icons": [
+        "shiori"
+      ],
+      "patterns": [
+        "\\bShiori(?:\\s+Novella|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "bijou",
+      "debut_name": "Koseki Bijou",
+      "group": 1,
+      "default_icon": "bijou",
+      "known_icons": [
+        "bijou"
+      ],
+      "patterns": [
+        "\\b(?:Koseki\\s+)?Bijou(?:-(?:chan|san|sama|senpai))?\\b",
+        "\\bBiboo\\b"
+      ]
+    },
+    {
+      "id": "nerissa",
+      "debut_name": "Nerissa Ravencroft",
+      "group": 1,
+      "default_icon": "nerissa",
+      "known_icons": [
+        "nerissa"
+      ],
+      "patterns": [
+        "\\bNerissa(?:\\s+Ravencroft|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "fuwawa",
+      "debut_name": "Fuwawa Abyssguard",
+      "group": 1,
+      "default_icon": "fuwawa",
+      "known_icons": [
+        "fuwawa"
+      ],
+      "patterns": [
+        "\\bFuwawa(?:\\s+Abyssguard|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "mococo",
+      "debut_name": "Mococo Abyssguard",
+      "group": 1,
+      "default_icon": "mococo",
+      "known_icons": [
+        "mococo"
+      ],
+      "patterns": [
+        "\\bMococo(?:\\s+Abyssguard|-(?:chan|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "ao",
+      "debut_name": "Hiodoshi Ao",
+      "group": 1,
+      "default_icon": "ao",
+      "known_icons": [
+        "ao"
+      ],
+      "patterns": [
+        "\\bHiodoshi\\s+Ao\\b",
+        "\\bAo-(?:kun|chan|san|sama|kuyu)\\b"
+      ]
+    },
+    {
+      "id": "kanade",
+      "debut_name": "Otonose Kanade",
+      "group": 1,
+      "default_icon": "kanade",
+      "known_icons": [
+        "kanade"
+      ],
+      "patterns": [
+        "\\bOtonose\\s+Kanade\\b",
+        "\\bKanade(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "ririka",
+      "debut_name": "Ichijou Ririka",
+      "group": 1,
+      "default_icon": "ririka",
+      "known_icons": [
+        "ririka"
+      ],
+      "patterns": [
+        "\\b(?:Ichijou\\s+)?Ririka(?:-(?:chan|san|sama|shachou))?\\b"
+      ]
+    },
+    {
+      "id": "raden",
+      "debut_name": "Juufuutei Raden",
+      "group": 1,
+      "default_icon": "raden",
+      "known_icons": [
+        "raden"
+      ],
+      "patterns": [
+        "\\b(?:Juufuutei\\s+)?Raden(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "hajime",
+      "debut_name": "Todoroki Hajime",
+      "group": 1,
+      "default_icon": "hajime",
+      "known_icons": [
+        "hajime"
+      ],
+      "patterns": [
+        "\\b(?:Todoroki\\s+)?Hajime(?:-(?:chan|san|sama|banchou))?\\b",
+        "\\bBancho\\b"
+      ]
+    },
+    {
+      "id": "elizabeth",
+      "debut_name": "Elizabeth Rose Bloodflame",
+      "group": 1,
+      "default_icon": "elizabeth",
+      "known_icons": [
+        "elizabeth"
+      ],
+      "patterns": [
+        "\\bElizabeth(?:\\s+Rose(?:\\s+Bloodflame)?)?\\b"
+      ]
+    },
+    {
+      "id": "gigi",
+      "debut_name": "Gigi Murin",
+      "group": 1,
+      "default_icon": "gigi",
+      "known_icons": [
+        "gigi"
+      ],
+      "patterns": [
+        "\\bGigi(?:\\s+Murin|-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "cecilia",
+      "debut_name": "Cecilia Immergreen",
+      "group": 1,
+      "default_icon": "cecilia",
+      "known_icons": [
+        "cecilia"
+      ],
+      "patterns": [
+        "\\bCecilia(?:\\s+Immergreen|-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "raora",
+      "debut_name": "Raora Panthera",
+      "group": 1,
+      "default_icon": "raora",
+      "known_icons": [
+        "raora"
+      ],
+      "patterns": [
+        "\\bRaora(?:\\s+Panthera|-(?:chan|san|sama|mama))?\\b"
+      ]
+    },
+    {
+      "id": "riona",
+      "debut_name": "Isaki Riona",
+      "group": 1,
+      "default_icon": "riona",
+      "known_icons": [
+        "riona"
+      ],
+      "patterns": [
+        "\\b(?:Isaki\\s+)?Riona(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "niko",
+      "debut_name": "Koganei Niko",
+      "group": 1,
+      "default_icon": "niko",
+      "known_icons": [
+        "niko"
+      ],
+      "patterns": [
+        "\\b(?:Koganei\\s+)?Niko(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "su",
+      "debut_name": "Mizumiya Su",
+      "group": 1,
+      "default_icon": "su",
+      "known_icons": [
+        "su"
+      ],
+      "patterns": [
+        "\\bMizumiya\\s+Su\\b",
+        "\\bSu-(?:chan|san|sama)\\b"
+      ]
+    },
+    {
+      "id": "chihaya",
+      "debut_name": "Rindo Chihaya",
+      "group": 1,
+      "default_icon": "chihaya",
+      "known_icons": [
+        "chihaya"
+      ],
+      "patterns": [
+        "\\b(?:Rindo\\s+)?Chihaya(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "vivi",
+      "debut_name": "Kikirara Vivi",
+      "group": 1,
+      "default_icon": "vivi",
+      "known_icons": [
+        "vivi"
+      ],
+      "patterns": [
+        "\\b(?:Kikirara\\s+)?Vivi(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "michiru",
+      "debut_name": "Izuki Michiru",
+      "group": 1,
+      "default_icon": "michiru",
+      "known_icons": [
+        "michiru"
+      ],
+      "patterns": [
+        "\\b(?:Izuki\\s+)?Michiru(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "sayaka",
+      "debut_name": "Hanazono Sayaka",
+      "group": 1,
+      "default_icon": "sayaka",
+      "known_icons": [
+        "sayaka"
+      ],
+      "patterns": [
+        "\\b(?:Hanazono\\s+)?Sayaka(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "yuki_holoan",
+      "debut_name": "Kazeshiro Yuki",
+      "group": 1,
+      "default_icon": "yuki",
+      "known_icons": [
+        "yuki"
+      ],
+      "patterns": [
+        "\\bKazeshiro\\s+Yuki\\b"
+      ]
+    },
+    {
+      "id": "neon",
+      "debut_name": "Yoinagi Neon",
+      "group": 1,
+      "default_icon": "neon",
+      "known_icons": [
+        "neon"
+      ],
+      "patterns": [
+        "\\bYoinagi\\s+Neon\\b"
+      ]
+    },
+    {
+      "id": "mira",
+      "debut_name": "Reirei Mira",
+      "group": 1,
+      "default_icon": "mira",
+      "known_icons": [
+        "mira"
+      ],
+      "patterns": [
+        "\\bReirei\\s+Mira\\b"
+      ]
+    },
+    {
+      "id": "lyra",
+      "debut_name": "Kiyosumi Lyra",
+      "group": 1,
+      "default_icon": "lyra",
+      "known_icons": [
+        "lyra"
+      ],
+      "patterns": [
+        "\\bKiyosumi\\s+Lyra\\b"
+      ]
+    },
+    {
+      "id": "sayana",
+      "debut_name": "Sumishio Sayana",
+      "group": 1,
+      "default_icon": "sayana",
+      "known_icons": [
+        "sayana"
+      ],
+      "patterns": [
+        "\\bSumishio\\s+Sayana\\b"
+      ]
+    },
+    {
+      "id": "rirara",
+      "debut_name": "Rumigaki Rirara",
+      "group": 1,
+      "default_icon": "rirara",
+      "known_icons": [
+        "rirara"
+      ],
+      "patterns": [
+        "\\bRumigaki\\s+Rirara\\b"
+      ]
+    },
+    {
+      "id": "hinami",
+      "debut_name": "Yuikawa Hinami",
+      "group": 1,
+      "default_icon": "hinami",
+      "known_icons": [
+        "hinami"
+      ],
+      "patterns": [
+        "\\bYuikawa\\s+Hinami\\b"
+      ]
+    },
+    {
+      "id": "miyabi",
+      "debut_name": "Hanasaki Miyabi",
+      "group": 2,
+      "default_icon": "miyabi",
+      "known_icons": [
+        "miyabi"
+      ],
+      "patterns": [
+        "\\b(?:Hanasaki\\s+)?Miyabi(?:-(?:kun|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "izuru",
+      "debut_name": "Kanade Izuru",
+      "group": 2,
+      "default_icon": "izuru",
+      "known_icons": [
+        "izuru"
+      ],
+      "patterns": [
+        "\\b(?:Kanade\\s+)?Izuru(?:-(?:kun|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "aruran",
+      "debut_name": "Arurandeisu",
+      "group": 2,
+      "default_icon": "aruran1",
+      "known_icons": [
+        "aruran1",
+        "aruran2"
+      ],
+      "patterns": [
+        "\\bAruran(?:deisu)?(?:-(?:san|kun|sama|papa))?\\b"
+      ]
+    },
+    {
+      "id": "rikka",
+      "debut_name": "Rikka",
+      "group": 2,
+      "default_icon": "rikka",
+      "known_icons": [
+        "rikka"
+      ],
+      "patterns": [
+        "\\bRikka(?:-(?:kun|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "astel",
+      "debut_name": "Astel Leda",
+      "group": 2,
+      "default_icon": "astel",
+      "known_icons": [
+        "astel"
+      ],
+      "patterns": [
+        "\\bAstel(?:\\s+Leda|-(?:kun|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "temma",
+      "debut_name": "Kishido Temma",
+      "group": 2,
+      "default_icon": "temma",
+      "known_icons": [
+        "temma"
+      ],
+      "patterns": [
+        "\\b(?:Kishido\\s+)?Temma(?:-(?:kun|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "roberu",
+      "debut_name": "Yukoku Roberu",
+      "group": 2,
+      "default_icon": "roberu",
+      "known_icons": [
+        "roberu"
+      ],
+      "patterns": [
+        "\\b(?:Yukoku\\s+)?Rober(?:u|to)(?:-(?:kun|san|sama|chan|master))?\\b"
+      ]
+    },
+    {
+      "id": "shien",
+      "debut_name": "Kageyama Shien",
+      "group": 2,
+      "default_icon": "shien",
+      "known_icons": [
+        "shien"
+      ],
+      "patterns": [
+        "\\b(?:Kageyama\\s+)?Shien(?:-(?:kun|san|sama|boss))?\\b"
+      ]
+    },
+    {
+      "id": "oga",
+      "debut_name": "Aragami Oga",
+      "group": 2,
+      "default_icon": "oga",
+      "known_icons": [
+        "oga"
+      ],
+      "patterns": [
+        "\\b(?:Aragami\\s+)?Oga(?:-(?:kun|san|sama|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "fuma",
+      "debut_name": "Yatogami Fuma",
+      "group": 2,
+      "default_icon": "fuma",
+      "known_icons": [
+        "fuma"
+      ],
+      "patterns": [
+        "\\b(?:Yatogami\\s+)?Fuma(?:-(?:kun|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "uyu",
+      "debut_name": "Utsugi Uyu",
+      "group": 2,
+      "default_icon": "uyu",
+      "known_icons": [
+        "uyu"
+      ],
+      "patterns": [
+        "\\b(?:Utsugi\\s+)?Uyu(?:-(?:kun|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "gamma",
+      "debut_name": "Hiodoshi Gamma",
+      "group": 2,
+      "default_icon": "gamma",
+      "known_icons": [
+        "gamma"
+      ],
+      "patterns": [
+        "\\b(?:Hiodoshi\\s+)?Gamma(?:-(?:kun|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "rio",
+      "debut_name": "Minase Rio",
+      "group": 2,
+      "default_icon": "rio",
+      "known_icons": [
+        "rio"
+      ],
+      "patterns": [
+        "\\b(?:Minase\\s+)?Rio(?:-(?:kun|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "altare",
+      "debut_name": "Regis Altare",
+      "group": 2,
+      "default_icon": "altare",
+      "known_icons": [
+        "altare"
+      ],
+      "patterns": [
+        "\\b(?:Regis\\s+)?Altare(?:-(?:kun|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "dezmond",
+      "debut_name": "Magni Dezmond",
+      "group": 2,
+      "default_icon": "dezmond",
+      "known_icons": [
+        "dezmond"
+      ],
+      "patterns": [
+        "\\b(?:Magni\\s+)?Dezmond\\b",
+        "\\bMagni\\b"
+      ]
+    },
+    {
+      "id": "syrios",
+      "debut_name": "Axel Syrios",
+      "group": 2,
+      "default_icon": "syrios",
+      "known_icons": [
+        "syrios"
+      ],
+      "patterns": [
+        "\\b(?:Axel\\s+)?Syrios\\b",
+        "\\bAxel(?:-(?:kun|san))?\\b"
+      ]
+    },
+    {
+      "id": "vesper",
+      "debut_name": "Noir Vesper",
+      "group": 2,
+      "default_icon": "vesper",
+      "known_icons": [
+        "vesper"
+      ],
+      "patterns": [
+        "\\b(?:Noir\\s+)?Vesper(?:-(?:san|kun))?\\b"
+      ]
+    },
+    {
+      "id": "bettel",
+      "debut_name": "Gavis Bettel",
+      "group": 2,
+      "default_icon": "bettel",
+      "known_icons": [
+        "bettel"
+      ],
+      "patterns": [
+        "\\b(?:Gavis\\s+)?Bettel\\b"
+      ]
+    },
+    {
+      "id": "flayon",
+      "debut_name": "Machina X Flayon",
+      "group": 2,
+      "default_icon": "flayon",
+      "known_icons": [
+        "flayon"
+      ],
+      "patterns": [
+        "\\b(?:Machina\\s+X\\s+)?Flayon\\b"
+      ]
+    },
+    {
+      "id": "hakka",
+      "debut_name": "Banzoin Hakka",
+      "group": 2,
+      "default_icon": "hakka",
+      "known_icons": [
+        "hakka"
+      ],
+      "patterns": [
+        "\\b(?:Banzoin\\s+)?Hakka(?:-(?:kun|san))?\\b"
+      ]
+    },
+    {
+      "id": "shinri",
+      "debut_name": "Josuiji Shinri",
+      "group": 2,
+      "default_icon": "shinri",
+      "known_icons": [
+        "shinri"
+      ],
+      "patterns": [
+        "\\b(?:Josuiji\\s+)?Shinri(?:-(?:san|kun))?\\b"
+      ]
+    },
+    {
+      "id": "rexford",
+      "debut_name": "Jurard T Rexford",
+      "group": 2,
+      "default_icon": "rexford",
+      "known_icons": [
+        "rexford"
+      ],
+      "patterns": [
+        "\\bJurard(?:\\s+T\\.?\\s+Rexford)?\\b",
+        "\\bRexford\\b"
+      ]
+    },
+    {
+      "id": "goldbullet",
+      "debut_name": "Goldbullet",
+      "group": 2,
+      "default_icon": "goldbullet",
+      "known_icons": [
+        "goldbullet"
+      ],
+      "patterns": [
+        "\\bGoldbullet\\b"
+      ]
+    },
+    {
+      "id": "octavio",
+      "debut_name": "Octavio",
+      "group": 2,
+      "default_icon": "octavio",
+      "known_icons": [
+        "octavio"
+      ],
+      "patterns": [
+        "\\bOctavio\\b"
+      ]
+    },
+    {
+      "id": "ruze",
+      "debut_name": "Crimzon Ruze",
+      "group": 2,
+      "default_icon": "ruze",
+      "known_icons": [
+        "ruze"
+      ],
+      "patterns": [
+        "\\b(?:Crimzon\\s+)?Ruze\\b"
+      ]
+    },
+    {
+      "id": "delu",
+      "debut_name": "Delutaya",
+      "group": 3,
+      "default_icon": "delu",
+      "known_icons": [
+        "delu"
+      ],
+      "patterns": [
+        "\\bDelu(?:taya)?(?:-(?:chan|san|sama))?\\b"
+      ]
+    },
+    {
+      "id": "kson",
+      "debut_name": "Kson",
+      "group": 3,
+      "default_icon": "kson",
+      "known_icons": [
+        "kson"
+      ],
+      "patterns": [
+        "\\bKson(?:-(?:san|sama|paisen|senpai|chan))?\\b"
+      ]
+    },
+    {
+      "id": "mike",
+      "debut_name": "Mikeneko",
+      "group": 3,
+      "default_icon": "mike1",
+      "known_icons": [
+        "mike1",
+        "mike2"
+      ],
+      "patterns": [
+        "\\bMikeneko(?:-(?:san|sama|chan|senpai))?\\b"
+      ]
+    },
+    {
+      "id": "koneko",
+      "debut_name": "Koneko",
+      "group": 3,
+      "default_icon": "koneko",
+      "known_icons": [
+        "koneko"
+      ],
+      "patterns": [
+        "\\bKoneko(?:-(?:san|sama|chan))?\\b"
+      ]
+    },
+    {
+      "id": "rei",
+      "debut_name": "Yubari Rei",
+      "group": 3,
+      "default_icon": "rei",
+      "known_icons": [
+        "rei"
+      ],
+      "patterns": [
+        "\\bYubari\\s+Rei\\b"
+      ]
+    },
+    {
+      "id": "rica",
+      "debut_name": "Hanamiya Rica",
+      "group": 3,
+      "default_icon": "rica",
+      "known_icons": [
+        "rica"
+      ],
+      "patterns": [
+        "\\bHanamiya\\s+Rica\\b"
+      ]
+    },
+    {
+      "id": "roa",
+      "debut_name": "Kurageu Roa",
+      "group": 3,
+      "default_icon": "roa",
+      "known_icons": [
+        "roa"
+      ],
+      "patterns": [
+        "\\bKurageu\\s+Roa\\b"
+      ]
+    },
+    {
+      "id": "sakuna",
+      "debut_name": "Yuuki Sakuna",
+      "group": 3,
+      "default_icon": "sakuna",
+      "known_icons": [
+        "sakuna"
+      ],
+      "patterns": [
+        "\\bYuuki\\s+Sakuna\\b"
+      ]
+    },
+    {
+      "id": "dooby",
+      "debut_name": "Dooby",
+      "group": 3,
+      "default_icon": "dooby",
+      "known_icons": [
+        "dooby"
+      ],
+      "patterns": [
+        "\\bDooby\\b"
+      ]
+    },
+    {
+      "id": "saba",
+      "debut_name": "Sameko Saba",
+      "group": 3,
+      "default_icon": "saba",
+      "known_icons": [
+        "saba"
+      ],
+      "patterns": [
+        "\\bSameko\\s+Saba\\b"
+      ]
+    },
+    {
+      "id": "nimi",
+      "debut_name": "Nimi Nightmare",
+      "group": 3,
+      "default_icon": "nimi",
+      "known_icons": [
+        "nimi"
+      ],
+      "patterns": [
+        "\\bNimi\\s+Nightmare\\b"
+      ]
+    },
+    {
+      "id": "shachimu",
+      "debut_name": "Shachimu",
+      "group": 3,
+      "default_icon": "shachimu",
+      "known_icons": [
+        "shachimu"
+      ],
+      "patterns": [
+        "\\bShachimu\\b"
+      ]
+    },
+    {
+      "id": "ruka",
+      "debut_name": "Amagai Ruka",
+      "group": 3,
+      "default_icon": "ruka",
+      "known_icons": [
+        "ruka"
+      ],
+      "patterns": [
+        "\\bAmagai\\s+Ruka\\b",
+        "\\bAppare\\s+Hinata\\b"
+      ]
+    },
+    {
+      "id": "komori",
+      "debut_name": "Mizuchima Komori",
+      "group": 3,
+      "default_icon": "komori",
+      "known_icons": [
+        "komori"
+      ],
+      "patterns": [
+        "\\bMizuchima\\s+Komori\\b"
+      ]
+    }
+  ]
+}
