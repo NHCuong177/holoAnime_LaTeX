@@ -221,13 +221,12 @@ Gồm 3 dạng câu chuyện chính quy (hiển thị ở góc trên bên trái 
 
 3. **`PERSONNALISÉ` (Tập tự làm / Sáng tác bổ sung):**
    * Các tập truyện do chính tác giả tự sáng tác hoặc biên dịch độc lập, nhằm mục đích bù đắp và hoàn thiện một chương sách cho đủ định ngạch (mỗi chương gồm 13 tập).
-   * Không có ngày phát hành chính thức (`Release Date`), số tập được đánh bằng chữ viết (chữ Nôm, chữ Hán hiện đại hoặc Hán cổ, ví dụ: `KHÔNG`, `NHẤT`, `NHỊ`...).
+   * Không có ngày phát hành chính thức (`Release Date`), số tập được đánh bằng chữ, ví dụ: `KHÔNG`, `MỘT`, `HAI`....
    * **Nội dung chủ yếu của các tập `PERSONNALISÉ` bao gồm:**
      * Biên dịch các mẩu truyện ngắn, tiểu phẩm fanmade nổi tiếng trên cộng đồng;
      * Giả thiết các diễn biến nối tiếp câu chuyện của một tập chính thức;
      * Các mẩu chuyện xoay quanh các nhân vật có mối quan hệ gián tiếp với hololive hoặc sản phẩm liên quan;
-     * Phóng tác dựa theo các bộ manga/doujinshi chính thức hoặc không chính thức;
-     * Chuỗi câu chuyện độc quyền *"Ký túc xá của những thành viên hololive đã tốt nghiệp"* (nhánh `BookD` — xây dựng giả thiết cuộc sống thường nhật của Mano Aloe, Kiryu Coco, Uruha Rushia, Tsukumo Sana, Yozora Mel cùng Kuon sau khi rời công ty).
+     * Phóng tác dựa theo các bộ manga/doujinshi chính thức hoặc không chính thức.
    * Ví dụ: [C-00.tex](file:///d:/holoAnime_LaTeX/Book/hnG/Phase1/Book0/Episode/C-00.tex), [D-16.tex](file:///d:/holoAnime_LaTeX/Book/Extra/BookD/Episode/D-16.tex).
 
 #### B. Phân hệ Tiếng Đức (Áp dụng riêng cho `stars*collection` & quyển `SM`)
