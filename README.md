@@ -18,6 +18,15 @@ Phiên bản **LaTeX Edition** thay thế cho các bản thảo Word cũ trướ
 > **Tiếng Việt:**  
 > Dự án tiểu thuyết hóa này là tác phẩm phái sinh không chính thức do người hâm mộ sáng tác (Fan-made Derivative Work), được thực hiện hoàn toàn phi thương mại và phục vụ mục đích giải trí cho cộng đồng theo đúng hướng dẫn về tác phẩm phái sinh của các đơn vị sở hữu bản quyền (**COVER Corporation**, **ANYCOLOR Inc.**, **AppLand, Inc.** và **Draw Me A Pixel**). Tác giả chỉ sở hữu bản quyền đối với các nhân vật nguyên tác (Original Characters - OC) gồm **Gia đình Hikawa** cùng các nhân vật bạn học gốc của Kuon. Dự án hoàn toàn miễn phí, không tạo ra bất kỳ doanh thu nào và cam kết tuân thủ mọi yêu cầu chỉnh sửa/gỡ bỏ từ các đơn vị giữ bản quyền.
 
+> [!NOTE]
+> ### 🤖 Tuyên bố về việc sử dụng AI hỗ trợ (AI-Assisted Disclosure)
+>
+> **English:**  
+> Portions of this repository — including prose drafting/polishing, Vietnamese adaptation, LaTeX formatting, and technical tooling — were created or refined with the assistance of generative AI tools under the author's direct supervision, direction, and editorial review. All original characters (OCs), overarching lore, plot direction, and final creative decisions remain the work of the author.
+>
+> **Tiếng Việt:**  
+> Một phần nội dung trong kho lưu trữ này — bao gồm hỗ trợ chuyển thể văn xuôi, biên tập câu chữ, định dạng mã nguồn LaTeX và công cụ kiểm tra kỹ thuật — được thực hiện hoặc tinh chỉnh với sự hỗ trợ của công cụ AI tạo sinh dưới sự chỉ đạo, kiểm duyệt và chỉnh sửa trực tiếp của tác giả. Toàn bộ nhân vật nguyên tác (OC), hệ thống lore, định hướng cốt truyện và quyết định biên tập cuối cùng đều do tác giả nắm giữ và chịu trách nhiệm.
+
 ---
 
 ## 1. Cấu trúc các bộ sách
